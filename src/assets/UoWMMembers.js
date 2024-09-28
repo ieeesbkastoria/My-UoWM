@@ -1,7 +1,9 @@
+import BergadosImg from '../assets/images/DimitriosIBergados.jpg';
+
 const UoWMMembers = [
   {
     name: "Δημήτριος Ι. Βέργαδος (Επιβλέπων) Αναπληρωτής Καθηγητής, Πρόεδρος του Τμήματος Πληροφορικής",
-    img: "src/assets/data/images/DimitriosIBergados.jpg"
+    img: BergadosImg
 
   },
   {

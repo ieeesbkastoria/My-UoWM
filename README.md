@@ -23,7 +23,7 @@
 <br />
 <div align="center">
     <img src="src/assets/images/UoWM.png" alt="Logo" width="80" height="80">
-  <h3 align="center">myCS</h3>
+  <h3 align="center">my.cs.uowm</h3>
   <i align="center">Fork of myUoM</i>
 
   <p align="center">

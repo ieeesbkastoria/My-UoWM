@@ -1,4 +1,3 @@
-import { useState, useEffect } from "react";
 import { Box, Flex, useColorModeValue } from "@chakra-ui/react";
 import ServicesCard from "../components/ServicesCard";
 import i18n from "../i18n";
@@ -44,8 +43,6 @@ function StudentCarePage() {
             fontSize={{ base: "md", lg: "2xl" }}
           > 
             {i18n.t("StudentCare")}
-            <br></br>
-            {i18n.t("StudentCare2")}
           </Flex>
       </Box>
       <br></br>
