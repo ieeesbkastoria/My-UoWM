@@ -58,15 +58,6 @@ import membersData from "../assets/data/projectMembers";
 import UoWMMembers from "../assets/UoWMMembers";
 import ProjectMembersList from "../components/ProjectMembersList";
 import { motion } from "framer-motion";
-import { SocialIcon } from "react-social-icons";
-import {
-  Modal,
-  ModalOverlay,
-  ModalContent,
-  ModalHeader,
-  ModalBody,
-  ModalCloseButton,
-} from "@chakra-ui/react";
 
 function AboutSettingsPage() {
   const SelectBorderColor = () => {

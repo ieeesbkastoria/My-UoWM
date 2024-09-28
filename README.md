@@ -22,7 +22,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-    <img src="src/assets/Images/UoWM.png" alt="Logo" width="80" height="80">
+    <img src="src/assets/images/UoWM.png" alt="Logo" width="80" height="80">
   <h3 align="center">myCS</h3>
   <i align="center">Fork of myUoM</i>
 
