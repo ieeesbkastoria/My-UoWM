@@ -8,33 +8,33 @@ const UoWMMembers = [
   },
   {
     name: "Γιάννης Κέπας",
-    socialMedia: "",
-    email: "",
+    socialMedia: "https://www.linkedin.com/in/giannis-kepas/  ",
+    email: "mailto:gkepas@gmail.com",
     img: "https://avatars.githubusercontent.com/u/61121754?v=4"
 
   },
   {
     name: "Παναγιώτης Παπαντώνης ",
     socialMedia: "https://www.linkedin.com/in/panagiotis-papantonis/",
-    email: "",
+    email: "mailto:panagiotispapantonis1@gmail.com",
     img: "https://avatars.githubusercontent.com/u/103947010?v=4",
   },
   {
     name: "Βαρβάρα Παναγιωτίδου ",
-    socialMedia: "",
-    email: "",
+    socialMedia: "https://www.linkedin.com/in/vana-panagiotidou-aabba430a/",
+    email: "mailto:",
     img: "https://avatars.githubusercontent.com/u/132597280?v=4",
   },
   {
     name: "Δημήτρης Παπακωνσταντίνου",
-    socialMedia: "",
-    email: "",
+    socialMedia: "https://www.linkedin.com/in/dimitrios-papakonstantinou-44a7672b3/",
+    email: "mailto:",
     img: "https://avatars.githubusercontent.com/u/95281510?v=4",
   },
   {
     name: "Σωτήρης Ζαχαρόπουλος",
     socialMedia: "",
-    email: "",
+    email: "mailto:",
     img: "https://avatars.githubusercontent.com/u/58138432?v=4",
   },
 ];
