@@ -9,7 +9,7 @@ const UoWMMembers = [
   {
     name: "Γιάννης Κέπας",
     socialMedia: "https://www.linkedin.com/in/giannis-kepas/  ",
-    email: "mailto:gkepas@gmail.com",
+    email: "mailto:gkepas@ieee.org",
     img: "https://avatars.githubusercontent.com/u/61121754?v=4"
 
   },
