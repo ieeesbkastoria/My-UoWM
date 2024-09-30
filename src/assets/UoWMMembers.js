@@ -10,7 +10,7 @@ const UoWMMembers = [
     name: "Γιάννης Κέπας",
     socialMedia: "https://www.linkedin.com/in/giannis-kepas/  ",
     email: "mailto:gkepas@ieee.org",
-    img: "https://avatars.githubusercontent.com/u/61121754?v=4"
+    img: "https://media.licdn.com/dms/image/v2/D4D03AQHjMSfZBX9UmQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1725538918529?e=1733356800&v=beta&t=vE3xNsNljcrrM-F_Q9sVLW9zZCFV6foxBByqo9yMOKQ"
 
   },
   {
