@@ -48,10 +48,8 @@ function App() {
   console.log("hello", Categories);
   // Load the preferred language from local storage and set it initially
   useEffect(() => {
-    const storedLanguage = localStorage.getItem('preferred_language');
-    if (storedLanguage && i18n.options.whitelist.includes(storedLanguage)) {
-      i18n.changeLanguage(storedLanguage);
-    }
+    // Always set the language to Greek (el) on app load
+    i18n.changeLanguage('el');
   }, []);
   const categoriesToDisplay = Categories.filter(
     ({ hide }) => hide === false
