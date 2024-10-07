@@ -64,7 +64,7 @@ const resources = {
       graduation_redirection_message:"Redirecting to section",
       graduation_description:"Please select Department from Settings",
       on_weekend:"On Weekend",
-      restaurantPage: "Menu Anouncement & Proggram",
+      restaurantPage: "Menu Announcement & Program",
       StudentPortal: "Student Portal",
        // Student Care
        StudentCare: "Salasidou Despina, Phone: 2467440003, E-mail: dsalasidou@uowm.gr, merimna-kas@uowm.gr",
