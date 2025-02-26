@@ -46,7 +46,7 @@ export const RESTAURANT_HOURS = {
   for_breakfast: {
     on_weekdays: {
       start: {
-        hours: 8,
+        hours: ,
         minutes: 0,
       },
       end: {

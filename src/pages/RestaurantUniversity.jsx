@@ -93,6 +93,12 @@ export default function RestaurantUniversity() {
                   <Td textAlign="center">18:00 - 21:00</Td>
                 </Tr>
               </Tbody>
+              <Tbody style={{ borderTop: "2px solid #00ABC1" }}>
+                <Tr>
+                  <Td textAlign="center">{i18n.t("breakfastWeekend")}</Td>
+                  <Td textAlign="center">09:00 - 10:00</Td>
+                </Tr>
+              </Tbody>
             </Table>
           </Box>
         </Box>

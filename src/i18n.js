@@ -63,7 +63,7 @@ const resources = {
       error_description: "Please select Department from Settings",
       graduation_redirection_message:"Redirecting to section",
       graduation_description:"Please select Department from Settings",
-      on_weekend:"On Weekend",
+      on_weekend:"Saturday - Sunday:",
       restaurantPage: "Menu Announcement & Program",
       StudentPortal: "Student Portal",
        // Student Care
@@ -146,7 +146,7 @@ const resources = {
       error_description: "Παρακαλώ επιλέξτε τμήμα από τις ρυθμίσεις",
       graduation_redirection_message:"Ανακατεύθυνση στο τμήμα",
       graduation_description:"Παρακαλώ επιλέξτε τμήμα από τις ρυθμίσεις.",
-      on_weekend:"Σάββατο - Κυριακή",
+      on_weekend:"Σάββατο - Κυριακή:",
       restaurantPage: "Ανακοίνωση Μενού & Πρόγραμμα",
       StudentPortal: "Ηλεκτρονική Γραμματεία",
 // Student Care

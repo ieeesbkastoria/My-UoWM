@@ -67,8 +67,8 @@ function MapPage() {
           alignItems={"center"}
           py="1rem"
           px="0.75rem"
-          width="100%"
-          height="20%"
+          width="90%"
+          height="auto"
         >
           <Flex
             mx="1rem"

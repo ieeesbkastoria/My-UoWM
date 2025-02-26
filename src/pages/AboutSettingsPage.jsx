@@ -80,13 +80,14 @@ function AboutSettingsPage() {
             templateRows={{ sm: "1fr" }}
           >
             <ProjectMembersList
-              heading="Η ομάδα ανάπτυξης του myUoM"
-              membersList={membersData}
-            />
-            <ProjectMembersList
               heading="Η ομάδα ανάπτυξης του myCS.uowm"
               membersList={UoWMMembers}
             />
+            <ProjectMembersList
+              heading="Η ομάδα ανάπτυξης του myUoM"
+              membersList={membersData}
+            />
+            
           </Grid>
         </Flex>
       </Accordion>

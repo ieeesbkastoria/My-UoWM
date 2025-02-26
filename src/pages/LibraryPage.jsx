@@ -60,8 +60,9 @@ export default function LibraryPage() {
         alignItems="center"
         justifyContent={"center"}
         width={{ sm: "100%", lg: "fit-content" }}
-        height={{ lg: "75vh" }}
+        height="100%"
         paddingX="16px"
+        margin={{sm: "1rem", lg: "5rem 0 10rem 0"}}
       >
         {/* Ωράριο */}
         <Box
@@ -81,10 +82,10 @@ export default function LibraryPage() {
         >
           <Flex
             flexDirection={"column"}
-            alignItems="flex-start"
+            alignItems="center"
             h="fit-content"
             fontFamily="Syne"
-            w="1rem%"
+            w="100%"
             fontSize={{ base: "md", lg: "xl" }}
             color={useColorModeValue("#f3f3f3", "black")}
           >
@@ -101,27 +102,27 @@ export default function LibraryPage() {
             </Flex>
             <Flex mt="1rem" flexDirection={"row"} alignItems="center">
               <Box mx="0.5rem">
-                <Text as="span" fontWeight={"bold"}>
+                <Text as="" fontWeight={"bold"}>
                   {i18n.t("defPar")}
                 </Text>{" "}
-                <br />
+              </Box>
+              <Box mx="0.5rem">
                 {LIBRARY_OPENING_HOURS.on_weekdays.start}-
                 {LIBRARY_OPENING_HOURS.on_weekdays.end}
               </Box>
+            </Flex>
+            <Flex mt="1rem" flexDirection={"row"} alignItems="center">
               <Box mx="1rem">
-                <Text as="span" fontWeight={"bold"}>
+                <Text as="" fontWeight={"bold"}>
                   {i18n.t("on_weekend")}
                 </Text>{" "}
-                <br />
+              </Box>
+              <Box mx="0.5rem">
                 {LIBRARY_OPENING_HOURS.on_weekend.start
                   ? `${LIBRARY_OPENING_HOURS.on_on_weekend.start}-${LIBRARY_OPENING_HOURS.on_on_weekend.end}`
                   : i18n.t("kleista")}
               </Box>
             </Flex>
-              <Text>
-                <br/>
-                {LIBRARY_PHONE_LIST[2]}
-              </Text>
           </Flex>
         </Box>
         {/* Επικοινωνία  */}
@@ -143,16 +144,17 @@ export default function LibraryPage() {
           <Flex
             mx="1rem"
             flexDirection={"column"}
-            alignItems="flex-start"
+            alignItems="center"
             rowGap={"0.75rem"}
-            justifyContent={"flex-start"}
+            alignContent={"center"}
+            justifyContent={"center"}
             columnGap={"1rem"}
             color={useColorModeValue("#f3f3f3", "black")}
             fontFamily="Syne"
             w="auto"
             fontSize={{ base: "md", lg: "2xl" }}
           >
-            <Flex flexDirection={"row"} alignItems="center">
+            <Flex flexDirection={"row"} justifyContent="center">
               <PhoneIcon w={27} h={27} />
               <Text
                 fontSize={{ base: "lg", lg: "2xl" }}
@@ -165,58 +167,117 @@ export default function LibraryPage() {
             </Flex>
 
             <Flex
-              flexDirection={"row"}
+              flexDirection={"column"}
               alignItems="center"
-              justifyContent="space-between"
+              justifyContent="center"
               w="100%"
-              gap="2rem"
+              fontSize={{ base: "md", lg: "xl" }}
             >
               <Text>
-                {LIBRARY_PHONE_LIST[0]} <br/>
-                {LIBRARY_PHONE_LIST[1]} <br/>
+                {LIBRARY_PHONE_LIST[0]}
+              </Text>
+              <Text>
+                {LIBRARY_PHONE_LIST[1]}
+              </Text>
+            </Flex>
+            <Flex
+              flexDirection={"column"}
+              alignItems="center"
+              justifyContent="center"
+              w="100%"
+              fontSize={{ base: "md", lg: "xl" }}
+            >
+              <Text>
+                {LIBRARY_PHONE_LIST[2]}
+              </Text>
+              <Text>
+                {LIBRARY_PHONE_LIST[3]}
               </Text>
             </Flex>
           </Flex>
         </Box>
       </Flex>
-      <Button
-        color={useColorModeValue("#00ABC1", "#f3f3f3")}
-        variant="ghost"
-        fontWeight="bold"
-        fontFamily="Syne"
-        fontSize={{ base: "lg", lg: "2xl" }}
-        rightIcon={
-          <Box ml="0.5rem">
-            <svg
-              width="15px"
-              viewBox="0 0 10 10"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                d="M0.873535 9L8.91951 1"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={1.5}
-                stroke={useColorModeValue("#00ABC1", "#f3f3f3")}
-              />
-              <path
-                d="M0.873535 1H8.91951V9"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={1.5}
-                stroke={useColorModeValue("#00ABC1", "#f3f3f3")}
-              />
-            </svg>
-          </Box>
-        }
-        onClick={(e) => {
-          window.open("https://library.uowm.gr/?page_id=854");
-        }}
-        justifyContent="center"
-      >
-        {i18n.t("istoselidaVivliothikis")}
-      </Button>
+      <Flex
+        display={"flex"}
+        flexDirection={"column"}
+        gap={{ base: "1rem", lg: "2rem" }}>
+        <Button
+          color={useColorModeValue("#00ABC1", "#f3f3f3")}
+          variant="ghost"
+          fontWeight="bold"
+          fontFamily="Syne"
+          fontSize={{ base: "lg", lg: "2xl" }}
+          rightIcon={
+            <Box ml="0.5rem">
+              <svg
+                width="15px"
+                viewBox="0 0 10 10"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M0.873535 9L8.91951 1"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={1.5}
+                  stroke={useColorModeValue("#00ABC1", "#f3f3f3")}
+                />
+                <path
+                  d="M0.873535 1H8.91951V9"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={1.5}
+                  stroke={useColorModeValue("#00ABC1", "#f3f3f3")}
+                />
+              </svg>
+            </Box>
+          }
+          onClick={(e) => {
+            window.open("https://library.uowm.gr/?page_id=854");
+          }}
+          justifyContent="center"
+        >
+          {i18n.t("istoselidaVivliothikis")}
+        </Button>
+        <Button
+          color={useColorModeValue("#00ABC1", "#f3f3f3")}
+          variant="ghost"
+          fontWeight="bold"
+          fontFamily="Syne"
+          fontSize={{ base: "lg", lg: "2xl" }}
+          rightIcon={
+            <Box ml="0.5rem">
+              <svg
+                width="15px"
+                viewBox="0 0 10 10"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M0.873535 9L8.91951 1"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={1.5}
+                  stroke={useColorModeValue("#00ABC1", "#f3f3f3")}
+                />
+                <path
+                  d="M0.873535 1H8.91951V9"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={1.5}
+                  stroke={useColorModeValue("#00ABC1", "#f3f3f3")}
+                />
+              </svg>
+            </Box>
+          }
+          onClick={(e) => {
+            window.open("https://uowm-opac.seab.gr/");
+          }}
+          justifyContent="center"
+        >
+          {i18n.t("katalogosbibliothikis")}
+        </Button>
+      </Flex>
     </Flex>
   );
 }

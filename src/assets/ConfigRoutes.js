@@ -83,13 +83,13 @@ export const Categories = [
   {
     title: i18n.t("restaurant"),
     iconSVG: <MealIcon />,
-    route: "/RestaurantUniversity",
+    route: "https://www.uowm.gr/epikairotita/sitisi/enimerosi-gia-tin-leitoyrgia-ton-estiatorion-toy-panepistimioy-dytikis-makedonias-2024/",
     span: 1,
-    isExternal: false,
+    isExternal: true,
     requireSelection: false,
     position: 3,
     hide: false,
-    pageToDisplay: <RestaurantUniversity/>,
+    pageToDisplay: null,
   },
   {
     title: i18n.t("exams_schedule"),
