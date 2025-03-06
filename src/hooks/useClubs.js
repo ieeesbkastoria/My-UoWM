@@ -1,8 +1,8 @@
-import { servicesData as allServices } from "../assets/data/Services";
+import { servicesData as allClubs } from "../assets/data/Clubs";
 
 
-export const useServices = () => {
+export const useClubs = () => {
 
-    return allServices.sort((a, b) => a.index - b.index);
+    return allClubs.sort((a, b) => a.index - b.index);
 }
 

@@ -57,6 +57,7 @@ import MapPage from "../pages/MapPage";
 import StudentCare from "../pages/StudentCare";
 import RestaurantUniversity from "../pages/RestaurantUniversity";
 import i18n from "../i18n";
+import ClubsPage from "../pages/ClubsPage";
 export const Categories = [
   {
     title: i18n.t("announcements"),
@@ -171,13 +172,13 @@ export const Categories = [
   {
     title: i18n.t("studentClubs"),
     iconSVG: <StackedBooksIcon />,
-    route: "https://eudoxus.gr/",
+    route: "/clubs",
     span: 1,
-    isExternal: true,
+    isExternal: false,
     requireSelection: false,
     position: 11,
     hide: false,
-    pageToDisplay: null,
+    pageToDisplay: <ClubsPage />,
   },
   {
     title: i18n.t("freshmen_guides"),
