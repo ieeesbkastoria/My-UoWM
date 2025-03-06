@@ -8,9 +8,9 @@ import {
   useColorModeValue,
 } from "@chakra-ui/react";
 import ServicesCard from "../components/ServicesCard";
-import { useScrollToTopOnLoad, useServices } from "../hooks"
-export default function ServicesPage() {
-  const services = useServices();
+import { useScrollToTopOnLoad, useClubs } from "../hooks"
+export default function ClubsPage() {
+  const services = useClubs();
   useScrollToTopOnLoad();
 
   return (

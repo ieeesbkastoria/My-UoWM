@@ -9,6 +9,7 @@ import { useSocialMediaURLs } from './useSocialMediaURLs';
 import { useAnnouncementLink } from './useAnnouncementLink';
 import { useScheduleData } from './useScheduleData';
 import { useDepartments } from './useDepartments';
+import { useClubs } from './useClubs';
 export {
     useGuidesMdData,
     useScrollToTopOnLoad,
@@ -21,4 +22,5 @@ export {
     useAnnouncementLink,
     useScheduleData,
     useDepartments,
+    useClubs,
 }

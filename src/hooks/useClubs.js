@@ -1,4 +1,4 @@
-import { servicesData as allClubs } from "../assets/data/Clubs";
+import { ClubsData as allClubs } from "../assets/data/Clubs";
 
 
 export const useClubs = () => {
