@@ -17,6 +17,6 @@ spec:
     spec:
       containers:
         - name: my-cs-frontend
-          image: ieeesbkastoria/mycs-uowm:latest
+          image: netsim.cs.uowm.gr/ieee-lab/my.cs.uowm:latest
           ports:
             - containerPort: 80
