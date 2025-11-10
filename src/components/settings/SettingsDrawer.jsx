@@ -108,15 +108,15 @@ export function SettingsDrawer({ isOpen, onClose }) {
                             >
                                 <SettingsOption Icon={FaFileAlt} onClick={onClose} text={i18n.t("license")} />
                             </a>
-                            {/* <a
-                                href="https://drive.google.com/drive/folders/1LToRmuLuJDSXsTl99GL80mmP4ifcjw6V?usp=sharing"
+                            <a
+                                href={i18n.t("app_manual_link")}
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
                                 <SettingsOption Icon={FaBook} onClick={onClose} text={i18n.t("app_manual")} />
 
                             </a>
-                            <SettingsOption Icon={FaShareAlt} onClick={handleShare} text={i18n.t("share_app")} /> */}
+                            {/* <SettingsOption Icon={FaShareAlt} onClick={handleShare} text={i18n.t("share_app")} /> */}
                             <a
                                 href="https://netsim.cs.uowm.gr/gitlab/ieee-lab/my.cs.uowm"
                                 target="_blank"

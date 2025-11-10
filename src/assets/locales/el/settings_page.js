@@ -5,6 +5,8 @@ const el = {
     about_us: 'Σχετικά',
     license: 'Άδεια Χρήσης',
     app_manual: 'Εγχειρίδιο Εφαρμογής',
+    app_manual_link:
+        'https://drive.google.com/file/d/1XyErr6uPiJii2F1ab7UwlYgmDII1k4D2/view?usp=sharing',
     share_app: 'Κοινοποιήστε την εφαρμογή',
     gitlab_contribute: 'Πηγαίος Κώδικας',
     settings_close: 'Κλείσιμο',
