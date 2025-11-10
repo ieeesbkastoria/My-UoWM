@@ -108,7 +108,7 @@ export function SettingsDrawer({ isOpen, onClose }) {
                             >
                                 <SettingsOption Icon={FaFileAlt} onClick={onClose} text={i18n.t("license")} />
                             </a>
-                            <a
+                            {/* <a
                                 href="https://drive.google./drive/folders/1LToRmuLuJDSXsTl99GL80mmP4ifcjw6V?usp=sharing"
                                 target="_blank"
                                 rel="noopener noreferrer"
@@ -123,9 +123,9 @@ export function SettingsDrawer({ isOpen, onClose }) {
                                 rel="noopener noreferrer"
                             >
                                 <SettingsOption Icon={FaGitlab} onClick={onClose} text={i18n.t("gitlab_contribute")} />
-                            </a>
+                            </a> */}
                             <a
-                                href="https://docs.google.com/forms/d/1EYLswtiR87ZY1yumXJ04C5genP4QnikzGwsnZMhKGKQ/edit"
+                                href="https://forms.gle/FhbS51RGeBb1xzKi7"
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
