@@ -4,6 +4,7 @@ metadata:
   name: my-cs-deployment
   namespace: my-cs
 spec:
+  revisionHistoryLimit: 0
   replicas: 4
   selector:
     matchLabels:
