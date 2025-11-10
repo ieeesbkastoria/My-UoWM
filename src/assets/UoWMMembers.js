@@ -13,7 +13,7 @@ const UoWMMembers = [
     img: BergadosImg,
   },
   {
-    name: "Γιάννης Κέππας",
+    name: "Γιάννης Κέπας",
     socialMedia: "https://www.linkedin.com/in/giannis-kepas/",
     email: "mailto:gkepas@ieee.org",
     img: GiannisKeppas,
