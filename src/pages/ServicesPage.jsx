@@ -47,6 +47,7 @@ import {
 } from "@chakra-ui/react";
 import ServicesCard from "../components/ServicesCard";
 import { useServices } from "../hooks"
+import { colors } from "../theme/theme";
 export default function ServicesPage() {
   const services = useServices();
 
@@ -55,7 +56,7 @@ export default function ServicesPage() {
       <Tabs
         fontFamily="Syne"
         variant="enclosed"
-        colorScheme={useColorModeValue("#00ABC1", "#f3f3f3")}
+        colorScheme={useColorModeValue(colors.primary, colors.lightBg)}
       >
         <TabList flex="1">
           {services.map((service) => (

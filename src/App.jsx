@@ -42,6 +42,7 @@ import HomePage from "./pages/HomePage";
 import Header from "./components/Header";
 import { Categories } from "./assets/ConfigRoutes";
 import i18n from "./i18n";
+import { colors } from "./theme/theme";
 
 const FAQSettingsPage = lazy(() => import("./pages/FAQSettingsPage"));
 const AboutSettingsPage = lazy(() => import("./pages/AboutSettingsPage"));
@@ -49,7 +50,7 @@ const Error404 = lazy(() => import("./pages/Error404"));
 
 const PageFallback = () => (
   <Center h="50vh">
-    <Spinner color="#00ABC1" size="xl" />
+    <Spinner color={colors.primary} size="xl" />
   </Center>
 );
 
