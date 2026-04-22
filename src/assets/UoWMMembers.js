@@ -4,7 +4,7 @@ import panagiotatax from '../assets/images/panagiotatax.jpg';
 import GiorgosKokkinos from '../assets/images/GiorgosKokkinos.jpg';
 import sotiris from '../assets/images/sotiris.jpg';
 import DimPapakonstantinou from '../assets/images/Papakonstantinou.jpg';
-import VanaP from '../assets/images/VanaP.JPG';
+import VanaP from '../assets/images/VanaP.jpeg';
 
 const UoWMMembers = [
   {
