@@ -21,20 +21,18 @@ export default function ClubsPage() {
         colorScheme={useColorModeValue("#00ABC1", "#f3f3f3")}
       >
         <TabList flex="1">
-          {services.map((service) => {
-            return <Tab>{service.tabName}</Tab>;
-          })}
+          {services.map((service) => (
+            <Tab key={service.tabName}>{service.tabName}</Tab>
+          ))}
         </TabList>
         <TabPanels>
-          {services.map(({ services }) => {
-            return (
-              <TabPanel>
-                {services.map((service) => {
-                  return <ServicesCard srv={service} key={service.url} />;
-                })}
-              </TabPanel>
-            );
-          })}
+          {services.map(({ tabName, services: items }) => (
+            <TabPanel key={tabName}>
+              {items.map((service) => (
+                <ServicesCard srv={service} key={service.url} />
+              ))}
+            </TabPanel>
+          ))}
         </TabPanels>
       </Tabs>
     </Box>

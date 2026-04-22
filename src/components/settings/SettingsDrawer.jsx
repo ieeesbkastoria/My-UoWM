@@ -38,8 +38,6 @@ export function SettingsDrawer({ isOpen, onClose }) {
             if (navigator.canShare(shareOpts)) {
                 navigator.share(shareOpts);
             }
-        } else {
-            console.log("cannot share")
         }
 
 
