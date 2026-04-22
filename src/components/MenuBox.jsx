@@ -82,9 +82,7 @@ export default function MenuBox({ category }) {
 
   const handleNavigation = () => {
     isExternal
-        ? requireSelection
-            ? window.location.replace(route, "_blank")
-            : window.open(route, "_blank")
+        ? window.open(route, "_blank", "noopener,noreferrer")
         : navigate(route);
   };
 

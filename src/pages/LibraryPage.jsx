@@ -233,7 +233,7 @@ export default function LibraryPage() {
             </Box>
           }
           onClick={(e) => {
-            window.open("https://library.uowm.gr/?page_id=854");
+            window.open("https://library.uowm.gr/?page_id=854", "_blank", "noopener,noreferrer");
           }}
           justifyContent="center"
         >
@@ -271,7 +271,7 @@ export default function LibraryPage() {
             </Box>
           }
           onClick={(e) => {
-            window.open("https://uowm-opac.seab.gr/");
+            window.open("https://uowm-opac.seab.gr/", "_blank", "noopener,noreferrer");
           }}
           justifyContent="center"
         >

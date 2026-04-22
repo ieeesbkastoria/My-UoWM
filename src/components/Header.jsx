@@ -60,6 +60,7 @@ export default function Header() {
   const [currentName, setCurrentName] = useState(RouteDictionary(loc.pathname));
   useEffect(() => {
     setCurrentName(RouteDictionary(`${loc.pathname}`));
+    window.scrollTo(0, 0);
   }, [loc]);
 
   const goToHomePage = () => {

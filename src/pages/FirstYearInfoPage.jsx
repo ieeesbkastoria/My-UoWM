@@ -40,10 +40,7 @@ import React from "react";
 import Guide from "../components/freshmen/Guide.jsx";
 import GuideButton from "../components/freshmen/GuideButton.jsx";
 import { useGuidesMdData } from "../hooks/useGuidesMdData.js";
-import { useScrollToTopOnLoad } from "../hooks/useScrollToTopOnLoad";
-
 function ButtonListPage() {
-  useScrollToTopOnLoad();
   const { guideMd, firstYearGuidesTranslated, fetchGuideByPath, setGuideMd } =
     useGuidesMdData();
 

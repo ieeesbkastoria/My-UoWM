@@ -60,7 +60,7 @@ export default function AnnouncementsPage() {
       });
     }
     if (announcementLink) {
-      window.open(announcementLink.link);
+      window.open(announcementLink.link, "_blank", "noopener,noreferrer");
       navigate("/");
     }
   }, [depCode]);

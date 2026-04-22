@@ -43,8 +43,6 @@ import { Flex, Grid, Heading } from "@chakra-ui/react";
 import i18n from "../i18n";
 
 import { motion } from "framer-motion";
-import { useScrollToTopOnLoad } from "../hooks/useScrollToTopOnLoad";
-
 const stagger = {
   inView: {
     transition: {
@@ -67,7 +65,6 @@ export default function HomePage() {
   const categoriesSorted = sortToPlaceInDefinedOrder(Categories);
   const categoriesSortedAndWithoutHiddenPages =
     filterOutHiddenPages(categoriesSorted);
-  useScrollToTopOnLoad();
   return (
     <Flex
       direction="column"

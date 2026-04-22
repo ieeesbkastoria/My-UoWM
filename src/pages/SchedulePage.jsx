@@ -47,7 +47,7 @@ export default function SchedulePage({ examsProp, semesterProp }) {
   const navigate = useNavigate();
   const scheduleData = useScheduleData(depCode);
   const redirectTo = (link) => {
-    window.open(link);
+    window.open(link, "_blank", "noopener,noreferrer");
     navigate("/");
   };
 
