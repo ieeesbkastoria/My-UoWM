@@ -2,7 +2,7 @@
 # docker compose up -d --build
 
 # Use an official Node runtime as the base image
-FROM node:20-alpine AS build
+FROM node:24-alpine AS build
 
 # Set the working directory in the container to /app
 WORKDIR /app
