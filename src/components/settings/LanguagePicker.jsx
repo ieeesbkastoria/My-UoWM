@@ -38,16 +38,16 @@
 import { Flex, Box, useBreakpointValue } from "@chakra-ui/react";
 import i18n from "../../i18n";
 
-function GreekFlag({ onClick }) {
+function GreekFlag({ onClick, isActive }) {
   const widthOfSvg = useBreakpointValue({ base: "32px", md: "54px" });
-  return <Box onClick={onClick} overflow={"hidden"} width={widthOfSvg} height="auto" cursor={"pointer"}>
+  return <Box as="button" type="button" display="block" aria-label="Ελληνικά" lang="el" aria-pressed={isActive} onClick={onClick} overflow={"hidden"} width={widthOfSvg} height="auto" cursor={"pointer"}>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 27 18"><path fill="#0D5EAF" d="M0 0h27v18H0z" /><path fill="none" strokeWidth="2" stroke="#FFF" d="M5 0v11M0 5h10m0-2h17M10 7h17M0 11h27M0 15h27" /></svg>
   </Box>
 }
 
-function UKFlag({ onClick }) {
+function UKFlag({ onClick, isActive }) {
   const widthOfSvg = useBreakpointValue({ base: "42px", md: "64px" });
-  return <Box onClick={onClick} overflow={"hidden"} width={widthOfSvg} height="auto" cursor={"pointer"}>
+  return <Box as="button" type="button" display="block" aria-label="English" lang="en" aria-pressed={isActive} onClick={onClick} overflow={"hidden"} width={widthOfSvg} height="auto" cursor={"pointer"}>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30"><clipPath id="a"><path d="M0 0v30h60V0z" /></clipPath><clipPath id="b"><path d="M30 15h30v15zv15H0zH0V0zV0h30z" /></clipPath><g clipPath="url(#a)"><path d="M0 0v30h60V0z" fill="#012169" /><path d="M0 0l60 30m0-30L0 30" stroke="#fff" strokeWidth="6" /><path d="M0 0l60 30m0-30L0 30" clipPath="url(#b)" stroke="#C8102E" strokeWidth="4" /><path d="M30 0v30M0 15h60" stroke="#fff" strokeWidth="10" /><path d="M30 0v30M0 15h60" stroke="#C8102E" strokeWidth="6" /></g></svg>
   </Box>
 }
@@ -67,8 +67,8 @@ function LanguagePicker() {
   }
   return (<Flex mb={"0.5rem"} justifyContent={"center"} alignItems={"center"} columnGap={"2rem"}>
     {i18n.t("change_language")}
-    <GreekFlag onClick={() => changeLanguage("el")} />
-    <UKFlag onClick={() => changeLanguage("en")} />
+    <GreekFlag isActive={i18n.language === "el"} onClick={() => changeLanguage("el")} />
+    <UKFlag isActive={i18n.language === "en"} onClick={() => changeLanguage("en")} />
   </Flex>);
 }
 
