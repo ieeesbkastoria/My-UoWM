@@ -11,6 +11,7 @@ import enProjectMembers from "./assets/locales/en/project_members.js";
 import enSettingsPage from "./assets/locales/en/settings_page.js";
 import enAboutPage from "./assets/locales/en/about_page.js";
 import enError404 from "./assets/locales/en/error404.js"
+import enStudentCare from "./assets/locales/en/studentCare.js";
 import enUoWMMembers from "./assets/locales/en/uowm_members.js";
 
 import elRestaurant from "./assets/locales/el/restaurant.js";
@@ -24,7 +25,7 @@ import elProjectMembers from "./assets/locales/el/project_members.js";
 import elSettingsPage from "./assets/locales/el/settings_page.js";
 import elAboutPage from "./assets/locales/el/about_page.js";
 import elError404 from "./assets/locales/el/error404.js"
-import studentCare from "./assets/locales/el/studentCare.js";
+import elStudentCare from "./assets/locales/el/studentCare.js";
 import elUoWMMembers from "./assets/locales/el/uowm_members.js";
 
 const resources = {
@@ -41,7 +42,7 @@ const resources = {
       ...enSettingsPage,
       ...enAboutPage,
       ...enError404,
-      ...studentCare,
+      ...enStudentCare,
       ...enUoWMMembers,
       //categories.js
       search_no_results: "No results found.",
@@ -129,7 +130,7 @@ const resources = {
       ...elSettingsPage,
       ...elAboutPage,
       ...elError404,
-      ...studentCare,
+      ...elStudentCare,
       ...elUoWMMembers,
 
       //categories.js
