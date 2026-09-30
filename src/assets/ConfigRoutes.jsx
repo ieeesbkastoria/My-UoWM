@@ -51,7 +51,6 @@ import {
   StackedBooksIcon,
   StudentInPCIcon,
 } from "./icons";
-import i18n from "../i18n";
 
 const ServicesPage = lazy(() => import("../pages/ServicesPage"));
 const LibraryPage = lazy(() => import("../pages/LibraryPage"));
@@ -63,7 +62,7 @@ const ClubsPage = lazy(() => import("../pages/ClubsPage"));
 
 export const Categories = [
   {
-    title: i18n.t("announcements"),
+    titleKey: "announcements",
     iconSVG: <DepAnnounceIcon />,
     route: "https://cs.uowm.gr/category/announcements/",
     span: 2,
@@ -74,7 +73,7 @@ export const Categories = [
     pageComponent: null,
   },
   {
-    title: i18n.t("course_schedule"),
+    titleKey: "course_schedule",
     iconSVG: <CalendarTimeIcon />,
     route: "https://cs.uowm.gr/archiki-selida/orologio-programma-mathimaton",
     span: 1,
@@ -85,7 +84,7 @@ export const Categories = [
     pageComponent: null,
   },
   {
-    title: i18n.t("StudentPortal"),
+    titleKey: "StudentPortal",
     iconSVG: <StudentInPCIcon />,
     route: "https://students.uowm.gr",
     span: 1,
@@ -96,7 +95,7 @@ export const Categories = [
     pageComponent: null,
   },
   {
-    title: "Open eClass",
+    titleKey: "open_eclass",
     iconSVG: <LaptopTextbookIcon />,
     route: "https://eclass.uowm.gr/",
     span: 1,
@@ -107,7 +106,7 @@ export const Categories = [
     pageComponent: null,
   },
   {
-    title: i18n.t("map"),
+    titleKey: "map",
     iconSVG: <LocationIcon />,
     route: "/map",
     span: 1,
@@ -118,7 +117,7 @@ export const Categories = [
     pageComponent: MapPage,
   },
   {
-    title: i18n.t("foititiki_merimna"),
+    titleKey: "foititiki_merimna",
     iconSVG: <ManyPeopleIcon />,
     route: "/StudentCare",
     span: 1,
@@ -129,7 +128,7 @@ export const Categories = [
     pageComponent: StudentCare,
   },
   {
-    title: i18n.t("restaurant"),
+    titleKey: "restaurant",
     iconSVG: <MealIcon />,
     route: "/RestaurantUniversity",
     span: 2,
@@ -140,7 +139,7 @@ export const Categories = [
     pageComponent: RestaurantUniversity,
   },
   {
-    title: i18n.t("library"),
+    titleKey: "library",
     iconSVG: <LibraryIcon />,
     position: 8,
     hide: false,
@@ -151,7 +150,7 @@ export const Categories = [
     pageComponent: LibraryPage,
   },
   {
-    title: i18n.t("Services"),
+    titleKey: "Services",
     iconSVG: <PCInterfaceIcon />,
     route: "/services",
     span: 1,
@@ -162,7 +161,7 @@ export const Categories = [
     pageComponent: ServicesPage,
   },
   {
-    title: i18n.t("exams_schedule"),
+    titleKey: "exams_schedule",
     iconSVG: <ExamsTestIcon />,
     route: "https://cs.uowm.gr/archiki-selida/programma-spoudwn/programma-exetaseon/",
     isExternal: true,
@@ -173,7 +172,7 @@ export const Categories = [
     pageComponent: null,
   },
   {
-    title: i18n.t("studentClubs"),
+    titleKey: "studentClubs",
     iconSVG: <StackedBooksIcon />,
     route: "/clubs",
     span: 1,
@@ -184,7 +183,7 @@ export const Categories = [
     pageComponent: ClubsPage,
   },
   {
-    title: i18n.t("freshmen_guides"),
+    titleKey: "freshmen_guides",
     iconSVG: <PersonIcon />,
     route: "/firstyearinfo",
     span: 1,
@@ -195,7 +194,7 @@ export const Categories = [
     pageComponent: FirstYearInfoPage,
   },
   {
-    title: i18n.t("academic_personnel"),
+    titleKey: "academic_personnel",
     iconSVG: <PeopleIcon />,
     route: "https://cs.uowm.gr/archiki-selida/prosopiko/",
     span: 1,

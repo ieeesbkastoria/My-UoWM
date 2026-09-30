@@ -99,7 +99,7 @@ export default function HomePage() {
           </Heading>
         ) : null}
         {categoriesSortedAndWithoutHiddenPages.map((category) => (
-          <MenuBox category={category} key={category.title} />
+          <MenuBox category={category} key={category.titleKey} />
         ))}
       </Grid>
     </Flex>

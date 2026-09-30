@@ -54,8 +54,9 @@ import { colors } from "../theme/theme";
 
 export default function MenuBox({ category }) {
   const { t } = useTranslation();
-  const { title, iconSVG, route, span, isExternal, requireSelection } =
+  const { titleKey, iconSVG, route, span, isExternal, requireSelection } =
       category;
+  const title = t(titleKey);
   const { depName, depCode } = useDepName();
   const departments = useDepartments();
 

@@ -36,7 +36,7 @@
 
 */
 
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { Outlet, useNavigate, useLocation } from "react-router-dom";
 import myCS from "../assets/images/UoWM.png";
 import { Flex, Box, Heading, Image, useColorModeValue } from "@chakra-ui/react";
@@ -44,25 +44,20 @@ import SettingsButton from "./settings/SettingsButton";
 import { Categories } from "../assets/ConfigRoutes";
 import { LeftArrowIcon } from "../assets/icons";
 import HomeIcon from "../assets/icons/HomeIcon";
-import i18n from "../i18n";
 import { useTranslation } from "react-i18next";
 import { colors } from "../theme/theme";
-function RouteDictionary(route) {
-  if (route === "/") return i18n.t("initial_page");
-  else {
-    for (let i = 0; i < Categories.length; i++) {
-      if (Categories[i].route === route) return Categories[i].title;
-    }
-  }
+function getRouteTitleKey(route) {
+  if (route === "/") return "initial_page";
+  return Categories.find((category) => category.route === route)?.titleKey;
 }
 
 export default function Header() {
   const { t } = useTranslation();
   const navigate = useNavigate();
   const loc = useLocation();
-  const [currentName, setCurrentName] = useState(RouteDictionary(loc.pathname));
+  const titleKey = getRouteTitleKey(loc.pathname);
+  const currentName = titleKey ? t(titleKey) : "";
   useEffect(() => {
-    setCurrentName(RouteDictionary(`${loc.pathname}`));
     window.scrollTo(0, 0);
   }, [loc]);
 
