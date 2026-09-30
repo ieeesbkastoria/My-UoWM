@@ -52,7 +52,7 @@ export default function MenuButton() {
   }, [onClose]);
 
   const handleClick = () => {
-    window.history.pushState(null, "", "/");
+    window.history.pushState(null, "", window.location.href);
     onOpen();
   };
 
