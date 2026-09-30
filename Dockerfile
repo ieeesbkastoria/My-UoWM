@@ -12,7 +12,7 @@ COPY package*.json .
 
 # Using cache mount for npm install, so unchanged packages aren’t downloaded every time
 RUN --mount=type=cache,target=/root/.npm \
-    npm install
+    npm ci
 
 # Bundle app source inside Docker image it excludes files in .dockerignore
 COPY . .
