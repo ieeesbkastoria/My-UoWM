@@ -7,10 +7,12 @@ import {
   TabPanel,
   useColorModeValue,
 } from "@chakra-ui/react";
+import { useTranslation } from "react-i18next";
 import ServicesCard from "../components/ServicesCard";
 import { useClubs } from "../hooks"
 import { colors } from "../theme/theme";
 export default function ClubsPage() {
+  const { t } = useTranslation();
   const services = useClubs();
 
   return (
@@ -22,14 +24,17 @@ export default function ClubsPage() {
       >
         <TabList flex="1">
           {services.map((service) => (
-            <Tab key={service.tabName}>{service.tabName}</Tab>
+            <Tab key={service.tabNameKey}>{t(service.tabNameKey)}</Tab>
           ))}
         </TabList>
         <TabPanels>
-          {services.map(({ tabName, services: items }) => (
-            <TabPanel key={tabName}>
+          {services.map(({ tabNameKey, services: items }) => (
+            <TabPanel key={tabNameKey}>
               {items.map((service) => (
-                <ServicesCard srv={service} key={service.url} />
+                <ServicesCard
+                  srv={{ ...service, title: t(service.titleKey) }}
+                  key={service.url}
+                />
               ))}
             </TabPanel>
           ))}
