@@ -1,13 +1,17 @@
 import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { ChakraProvider } from "@chakra-ui/react";
+import { system } from "./theme/theme";
+import { ColorModeProvider } from "./components/ui/color-mode";
 import App from "./App";
 
 const renderApp = (route = "/") =>
   render(
     <MemoryRouter initialEntries={[route]}>
-      <ChakraProvider>
-        <App />
+      <ChakraProvider value={system}>
+        <ColorModeProvider>
+          <App />
+        </ColorModeProvider>
       </ChakraProvider>
     </MemoryRouter>
   );

@@ -46,7 +46,7 @@ import { SettingsDrawer } from "./SettingsDrawer";
 import { useTranslation } from "react-i18next";
 export default function MenuButton() {
   const { t } = useTranslation();
-  const { isOpen, onOpen, onClose } = useDisclosure();
+  const { open: isOpen, onOpen, onClose } = useDisclosure();
   // Close the drawer when the user presses the browser's back button
   useEffect(() => {
     window.addEventListener("popstate", onClose);

@@ -1,13 +1,5 @@
-import {
-  AccordionItem,
-  AccordionButton,
-  AccordionIcon,
-  AccordionPanel,
-  Box,
-  Image,
-  Text,
-  Flex,
-} from "@chakra-ui/react";
+import { Accordion, Box, Image, Text, Flex } from "@chakra-ui/react";
+import { ChevronDownIcon } from "../assets/icons";
 import { useColorModeValue } from "./ui/color-mode";
 import { SocialIcon } from "react-social-icons";
 import { colors } from "../theme/theme";
@@ -24,15 +16,16 @@ export default function ProjectMembersCard({ data }) {
   return (
     <Box
       w={{ sm: "95%", md: "75%", lg: "50%" }}
-      borderRadius="20"
+      mx="auto"
+      borderRadius="20px"
       overflow="hidden"
       border="2px"
       marginBottom={"10px"}
       borderColor={SelectBorderColor()}
     >
-      <AccordionItem border="none" w="100%">
+      <Accordion.Item value={data.name} border="none" w="100%">
         <Flex>
-          <AccordionButton
+          <Accordion.ItemTrigger
             display="flex"
             direction="row"
             alignItems="center"
@@ -67,11 +60,16 @@ export default function ProjectMembersCard({ data }) {
             >
               {data.name}
             </Text>
-            {(data.email || data.socialMedia) && <AccordionIcon />}
-          </AccordionButton>
+            {(data.email || data.socialMedia) && (
+              <Accordion.ItemIndicator>
+                <ChevronDownIcon />
+              </Accordion.ItemIndicator>
+            )}
+          </Accordion.ItemTrigger>
         </Flex>
         {data.email || data.socialMedia ? (
-          <AccordionPanel bgColor="transparent" pb={0}>
+          <Accordion.ItemContent>
+          <Accordion.ItemBody bgColor="transparent" pb={0}>
             <Flex direction="row" alignItems="start" fontFamily="Syne">
               {data.email && (
                 <SocialIcon
@@ -86,9 +84,10 @@ export default function ProjectMembersCard({ data }) {
                 />
               )}
             </Flex>
-          </AccordionPanel>
+          </Accordion.ItemBody>
+          </Accordion.ItemContent>
         ) : null}
-      </AccordionItem>
+      </Accordion.Item>
     </Box>
   );
 }

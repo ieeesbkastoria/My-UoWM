@@ -42,7 +42,16 @@ import { colors } from "../theme/theme";
 
 export default function ServicesCard({ srv }) {
   return (
-    <Link href={srv.url} isExternal w="100%" display="flex" flexDir="column" alignItems="center">
+    <Link
+      href={srv.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      color="inherit"
+      w="100%"
+      display="flex"
+      flexDir="column"
+      alignItems="center"
+    >
       <Flex
         display="flex"
         direction="row"
@@ -63,7 +72,7 @@ export default function ServicesCard({ srv }) {
         alt="profPic"
         overflow="hidden"
         gap={3}
-        borderRadius="20"
+        borderRadius="20px"
         border="2px"
         mb="1rem"
         borderColor={useColorModeValue(colors.primary, colors.lightBg)}
@@ -71,6 +80,7 @@ export default function ServicesCard({ srv }) {
         <Image
           src={srv.imgUrl}
           alt=""
+          objectFit="fill"
           width="60px"
           height="60px"
           borderRadius="full"

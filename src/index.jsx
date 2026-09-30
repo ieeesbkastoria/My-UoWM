@@ -44,7 +44,8 @@ import "@fontsource/syne/500.css";
 import "@fontsource/syne/600.css";
 import "@fontsource/syne/700.css";
 import "./index.css";
-import theme from "./theme/theme";
+import { system } from "./theme/theme";
+import { ColorModeProvider } from "./components/ui/color-mode";
 import App from "./App";
 import { BrowserRouter } from "react-router-dom";
 import "./i18n";
@@ -67,8 +68,10 @@ const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <StrictMode>
     <BrowserRouter>
-      <ChakraProvider theme={theme}>
-        <App />
+      <ChakraProvider value={system}>
+        <ColorModeProvider>
+          <App />
+        </ColorModeProvider>
       </ChakraProvider>
     </BrowserRouter>
   </StrictMode>

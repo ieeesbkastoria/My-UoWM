@@ -47,7 +47,7 @@ function Error404() {
 
   return (
     <Box
-      align="center"
+      textAlign="center"
       marginTop="1em"
       fontFamily="Syne"
       fontSize={{ sm: 11.95, md: 16, lg: 26, xl: 32 }}
@@ -60,11 +60,16 @@ function Error404() {
         <br />
         
         <Button
-          variant="link"
+          variant="plain"
+          h="auto"
+          minW="0"
+          p="0"
+          lineHeight="normal"
+          verticalAlign="baseline"
           fontSize="inherit"
           fontWeight="normal"
           color={useColorModeValue("black", "white")}
-          _hover={{ color: "blue.500" }}
+          _hover={{ color: "blue.500", textDecoration: "underline" }}
           onClick={() => navigate("/")}
         >
           {t("go_to_homepage")}

@@ -1,15 +1,4 @@
-import {
-  Drawer,
-  DrawerBody,
-  DrawerHeader,
-  DrawerOverlay,
-  DrawerContent,
-  DrawerFooter,
-  FormControl,
-  Flex,
-  Box,
-  Button,
-} from "@chakra-ui/react";
+import { Drawer, Portal, Flex, Box, Button } from "@chakra-ui/react";
 import { useColorModeValue } from "../ui/color-mode";
 import {
     FaQuestionCircle,
@@ -47,25 +36,27 @@ export function SettingsDrawer({ isOpen, onClose }) {
 
     };
     return (
-        <Drawer
-            fontFamily="Syne"
-            placement={"right"}
-            onClose={onClose}
-            isOpen={isOpen}
-            autoFocus={false}
-            size={["full", "md", "lg"]}
+        <Drawer.Root
+            placement="end"
+            open={isOpen}
+            onOpenChange={(e) => {
+                if (!e.open) onClose();
+            }}
+            size={{ base: "full", sm: "md", md: "lg" }}
         >
-            <DrawerOverlay />
-            <DrawerContent>
-                <DrawerHeader
+            <Portal>
+            <Drawer.Backdrop />
+            <Drawer.Positioner>
+            <Drawer.Content>
+                <Drawer.Header
                     color={useColorModeValue(colors.primary, colors.lightBg)}
                     backgroundColor={useColorModeValue(colors.lightBg, "black")}
                     borderBottomWidth="1px"
                     fontFamily="Syne"
                 >
                     {t("settings_title")}
-                </DrawerHeader>
-                <DrawerBody
+                </Drawer.Header>
+                <Drawer.Body
                     backgroundColor={useColorModeValue(colors.lightBg, "black")}
                     fontFamily="Syne"
                 >
@@ -80,15 +71,15 @@ export function SettingsDrawer({ isOpen, onClose }) {
                         <LanguagePicker />
                     </Flex>
                     <Box>
-                        <FormControl
-                            display="flex"
+                        <Flex
+                            w="100%"
                             alignItems="flex-start"
                             justifyContent={"space-between"}
                             color={useColorModeValue(colors.primary, colors.lightBg)}
                             my={"2rem"}
                         >
                             <ThemeToggle />
-                        </FormControl>
+                        </Flex>
 
                         <Box
                             color={useColorModeValue(colors.primary, colors.lightBg)}
@@ -145,9 +136,9 @@ export function SettingsDrawer({ isOpen, onClose }) {
                             />
                         </Box>
                     </Box>
-                </DrawerBody>
+                </Drawer.Body>
 
-                <DrawerFooter
+                <Drawer.Footer
                     backgroundColor={useColorModeValue(colors.lightBg, "black")}
                     color={useColorModeValue(colors.primary, colors.lightBg)}
                     justifyContent={"center"}
@@ -158,14 +149,16 @@ export function SettingsDrawer({ isOpen, onClose }) {
                         fontWeight="bold"
                         fontFamily="Syne"
                         fontSize={{ base: "sm", lg: "lg" }}
-                        _hover={false}
-                        leftIcon={<Box ml="0.5rem" pt="0.4rem">
-                            <CloseIcon />
-                        </Box>}
+                        _hover={{ bg: "transparent" }}
                     >
+                        <Box ml="0.5rem" pt="0.4rem">
+                            <CloseIcon />
+                        </Box>
                         {t("close")}
                     </Button>
-                </DrawerFooter>
-            </DrawerContent>
-        </Drawer>);
+                </Drawer.Footer>
+            </Drawer.Content>
+            </Drawer.Positioner>
+            </Portal>
+        </Drawer.Root>);
 }

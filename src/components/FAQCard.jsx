@@ -36,22 +36,16 @@
 
 */
 
-import {
-  AccordionItem,
-  AccordionButton,
-  AccordionIcon,
-  AccordionPanel,
-  Text,
-  Box,
-} from "@chakra-ui/react";
+import { Accordion, Text, Box } from "@chakra-ui/react";
+import { ChevronDownIcon } from "../assets/icons";
 import { useColorModeValue } from "./ui/color-mode";
 import { colors } from "../theme/theme";
 
 export default function FAQCard({ data }) {
   return (
     <Box mx={"0.5rem"} mb={"1rem"}>
-      <AccordionItem border="none">
-        <AccordionButton
+      <Accordion.Item value={data.question} border="none">
+        <Accordion.ItemTrigger
           _hover={{ bgColor: "transparent" }}
           margin="0 auto"
           width="80vw"
@@ -68,14 +62,18 @@ export default function FAQCard({ data }) {
               {data.question}
             </Text>
           </Box>
-          <AccordionIcon />
-        </AccordionButton>
-        <AccordionPanel>
-          <Box margin="0 auto" width="80vw" fontFamily="Syne" border="none">
-            {data.panel}
-          </Box>
-        </AccordionPanel>
-      </AccordionItem>
+          <Accordion.ItemIndicator>
+            <ChevronDownIcon />
+          </Accordion.ItemIndicator>
+        </Accordion.ItemTrigger>
+        <Accordion.ItemContent>
+          <Accordion.ItemBody>
+            <Box margin="0 auto" width="80vw" fontFamily="Syne" border="none">
+              {data.panel}
+            </Box>
+          </Accordion.ItemBody>
+        </Accordion.ItemContent>
+      </Accordion.Item>
     </Box>
   );
 }

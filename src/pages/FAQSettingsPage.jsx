@@ -61,14 +61,14 @@ export default function FAQSettingsPage() {
           {t("faq_subtitle")}
         </Text>
       </Box>
-      <Accordion allowToggle>
+      <Accordion.Root collapsible>
         {questionsAndAnswers.map(({ questionKey, answerKey }) => (
           <FAQCard
             data={{ question: t(questionKey), panel: t(answerKey) }}
             key={questionKey}
           />
         ))}
-      </Accordion>
+      </Accordion.Root>
     </Box>
   );
 }

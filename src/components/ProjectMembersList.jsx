@@ -36,7 +36,8 @@
 
 */
 
-import { AccordionItem, AccordionButton, AccordionIcon, AccordionPanel, Box, Divider, Flex, Text } from "@chakra-ui/react";
+import { Accordion, Box, Separator, Flex, Text } from "@chakra-ui/react";
+import { ChevronDownIcon } from "../assets/icons";
 import { useColorModeValue } from "./ui/color-mode";
 import ProjectMembersCard from "../components/ProjectMembersCard";
 
@@ -46,10 +47,10 @@ export default function ProjectMembersList({ membersList, subsections, heading }
   const subheadingColor = useColorModeValue("gray.500", "gray.400");
 
   return (
-    <Box borderRadius="20" w="100%" py="1rem" overflow="hidden" border="2px" borderColor={borderColor}>
-      <AccordionItem border="none" w="100%">
+    <Box borderRadius="20px" w="100%" py="1rem" overflow="hidden" border="2px" borderColor={borderColor}>
+      <Accordion.Item value={heading} border="none" w="100%">
         <Flex>
-          <AccordionButton
+          <Accordion.ItemTrigger
             display="flex"
             direction="row"
             alignItems="center"
@@ -68,14 +69,17 @@ export default function ProjectMembersList({ membersList, subsections, heading }
             <Text w="100%" display="flex" direction="row" alignItems="center" justifyContent="center" fontWeight="bold" fontSize={{ sm: 14, md: 16, lg: 18 }}>
               {heading}
             </Text>
-            <AccordionIcon />
-          </AccordionButton>
+            <Accordion.ItemIndicator>
+              <ChevronDownIcon />
+            </Accordion.ItemIndicator>
+          </Accordion.ItemTrigger>
         </Flex>
-        <AccordionPanel bgColor="transparent" pb={0}>
+        <Accordion.ItemContent>
+        <Accordion.ItemBody bgColor="transparent" pb={0}>
           {subsections
             ? subsections.map(({ heading: subheading, members }, i) => (
                 <Box key={subheading}>
-                  {i > 0 && <Divider my={3} borderColor={borderColor} opacity={0.4} />}
+                  {i > 0 && <Separator my={3} borderColor={borderColor} opacity={0.4} />}
                   <Text
                     textAlign="center"
                     fontWeight="semibold"
@@ -94,8 +98,9 @@ export default function ProjectMembersList({ membersList, subsections, heading }
             : membersList.map((data) => (
                 <ProjectMembersCard data={data} key={data.name} />
               ))}
-        </AccordionPanel>
-      </AccordionItem>
+        </Accordion.ItemBody>
+        </Accordion.ItemContent>
+      </Accordion.Item>
     </Box>
   );
 }

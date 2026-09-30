@@ -35,7 +35,7 @@
     -Fakidis
 
 */
-import { Divider, Flex } from "@chakra-ui/react";
+import { Separator, Flex } from "@chakra-ui/react";
 import React, { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import Guide from "../components/freshmen/Guide.jsx";
@@ -77,12 +77,11 @@ function ButtonListPage() {
                 />
                 {/* Last item should not have a divider on the bottom */}
                 {index !== firstYearGuidesTranslated.length - 1 ? (
-                  <Divider
+                  <Separator
                     borderColor={colors.primary}
                     _dark={{ borderColor: colors.lightBg }}
                     w="100%"
-                    borderBottomWidth={2}
-                    opacity={1}
+                    size="md"
                   />
                 ) : null}
               </React.Fragment>

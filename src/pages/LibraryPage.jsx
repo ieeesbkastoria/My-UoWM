@@ -105,7 +105,7 @@ export default function LibraryPage() {
             </Flex>
             <Flex mt="1rem" flexDirection={"row"} alignItems="center">
               <Box mx="0.5rem">
-                <Text as="" fontWeight={"bold"}>
+                <Text fontWeight={"bold"}>
                   {t("defPar")}
                 </Text>{" "}
               </Box>
@@ -116,7 +116,7 @@ export default function LibraryPage() {
             </Flex>
             <Flex mt="1rem" flexDirection={"row"} alignItems="center">
               <Box mx="1rem">
-                <Text as="" fontWeight={"bold"}>
+                <Text fontWeight={"bold"}>
                   {t("on_weekend")}
                 </Text>{" "}
               </Box>
@@ -210,37 +210,35 @@ export default function LibraryPage() {
           fontWeight="bold"
           fontFamily="Syne"
           fontSize={{ base: "lg", lg: "2xl" }}
-          rightIcon={
-            <Box ml="0.5rem">
-              <svg
-                width="15px"
-                viewBox="0 0 10 10"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M0.873535 9L8.91951 1"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={1.5}
-                  stroke={useColorModeValue(colors.primary, colors.lightBg)}
-                />
-                <path
-                  d="M0.873535 1H8.91951V9"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={1.5}
-                  stroke={useColorModeValue(colors.primary, colors.lightBg)}
-                />
-              </svg>
-            </Box>
-          }
           onClick={(e) => {
             window.open("https://library.uowm.gr/?page_id=854", "_blank", "noopener,noreferrer");
           }}
           justifyContent="center"
         >
           {t("istoselidaVivliothikis")}
+          <Box ml="0.5rem">
+            <svg
+              width="15px"
+              viewBox="0 0 10 10"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M0.873535 9L8.91951 1"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={1.5}
+                stroke={useColorModeValue(colors.primary, colors.lightBg)}
+              />
+              <path
+                d="M0.873535 1H8.91951V9"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={1.5}
+                stroke={useColorModeValue(colors.primary, colors.lightBg)}
+              />
+            </svg>
+          </Box>
         </Button>
         <Button
           color={useColorModeValue(colors.primary, colors.lightBg)}
@@ -248,37 +246,35 @@ export default function LibraryPage() {
           fontWeight="bold"
           fontFamily="Syne"
           fontSize={{ base: "lg", lg: "2xl" }}
-          rightIcon={
-            <Box ml="0.5rem">
-              <svg
-                width="15px"
-                viewBox="0 0 10 10"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M0.873535 9L8.91951 1"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={1.5}
-                  stroke={useColorModeValue(colors.primary, colors.lightBg)}
-                />
-                <path
-                  d="M0.873535 1H8.91951V9"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={1.5}
-                  stroke={useColorModeValue(colors.primary, colors.lightBg)}
-                />
-              </svg>
-            </Box>
-          }
           onClick={(e) => {
             window.open("https://uowm-opac.seab.gr/", "_blank", "noopener,noreferrer");
           }}
           justifyContent="center"
         >
           {t("katalogosbibliothikis")}
+          <Box ml="0.5rem">
+            <svg
+              width="15px"
+              viewBox="0 0 10 10"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M0.873535 9L8.91951 1"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={1.5}
+                stroke={useColorModeValue(colors.primary, colors.lightBg)}
+              />
+              <path
+                d="M0.873535 1H8.91951V9"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={1.5}
+                stroke={useColorModeValue(colors.primary, colors.lightBg)}
+              />
+            </svg>
+          </Box>
         </Button>
       </Flex>
     </Flex>

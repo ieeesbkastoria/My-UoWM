@@ -1,6 +1,6 @@
 import ReactMarkdown from "react-markdown";
 import { LeftArrowIcon } from "../../assets/icons";
-import { Flex, Divider, Heading } from "@chakra-ui/react";
+import { Flex, Separator, Heading } from "@chakra-ui/react";
 import { useColorModeValue } from "../ui/color-mode";
 import { useTranslation } from "react-i18next";
 import { useScrollToTopOnLoad } from "../../hooks/useScrollToTopOnLoad";
@@ -18,11 +18,10 @@ const Guide = ({ guideContent, onClick }) => {
   useScrollToTopOnLoad();
   return (
     <Flex direction="column" paddingX={4} align="center">
-      <Divider
+      <Separator
         borderColor={useColorModeValue(colors.primary, colors.lightBg)}
         w={{ sm: "100%", md: "90%", lg: "80%", "2xl": "60%", "3xl": "50%" }}
-        borderBottomWidth={2}
-        opacity={1}
+        size="md"
       />
       <Flex
         as="button"
@@ -53,11 +52,10 @@ const Guide = ({ guideContent, onClick }) => {
           {t("return_to_guides_list")}
         </Heading>
       </Flex>
-      <Divider
+      <Separator
         borderColor={useColorModeValue(colors.primary, colors.lightBg)}
         w={{ sm: "100%", md: "90%", lg: "80%", "2xl": "60%", "3xl": "50%" }}
-        borderBottomWidth={2}
-        opacity={1}
+        size="md"
       />
       <Flex
         direction="column"

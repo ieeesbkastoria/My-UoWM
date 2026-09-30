@@ -53,11 +53,11 @@ function AboutSettingsPage() {
   const { t } = useTranslation();
   return (
     <Box
-      align="center"
+      textAlign="center"
       marginTop="1em"
       fontSize={{ sm: 11.95, md: 16, lg: 26, xl: 32 }}
     >
-      <Image src={"UoWM.png"} alt="UoWM" width="100px" height="100px" />
+      <Image src={"UoWM.png"} alt="UoWM" width="100px" height="100px" mx="auto" />
       <Text marginTop="1em" fontSize={{ sm: 26, md: 30, lg: 34, xl: 38 }}>
         myCS.uowm
         <br />
@@ -65,9 +65,10 @@ function AboutSettingsPage() {
         <br />
         <br />
       </Text>
-      <Accordion allowMultiple mt="1rem">
+      <Accordion.Root multiple mt="1rem">
         <Flex
           w={{ sm: "90%", md: "75%", lg: "50%" }}
+          mx="auto"
           direction="row"
           align="center"
           justify="start"
@@ -94,7 +95,7 @@ function AboutSettingsPage() {
             
           </Grid>
         </Flex>
-      </Accordion>
+      </Accordion.Root>
     </Box>
   );
 }

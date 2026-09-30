@@ -20,6 +20,7 @@ import DiagonalRightArrowIcon from "./DiagonalRightArrowIcon";
 import DepAnnounceIcon from "./DepAnnounceIcon";
 import TimeIcon from "./TimeIcon";
 import PhoneIcon from "./PhoneIcon";
+import ChevronDownIcon from "./ChevronDownIcon";
 export {
   GraduationIcon,
   ExamsTestIcon,
@@ -43,4 +44,5 @@ export {
   DepAnnounceIcon,
   TimeIcon,
   PhoneIcon,
+  ChevronDownIcon,
 };
