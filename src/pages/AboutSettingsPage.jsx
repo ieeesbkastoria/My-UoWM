@@ -46,7 +46,6 @@ import {
 import membersData from "../assets/data/projectMembers";
 import UoWMMembers from "../assets/UoWMMembers";
 import ProjectMembersList from "../components/ProjectMembersList";
-import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 
 function AboutSettingsPage() {
@@ -75,9 +74,7 @@ function AboutSettingsPage() {
         >
           <Grid
             w="100%"
-            as={motion.section}
-            initial="initial"
-            animate="inView"
+            as="section"
             gap={{ sm: "1.5rem", lg: "2.5rem" }}
             templateRows={{ sm: "1fr" }}
           >

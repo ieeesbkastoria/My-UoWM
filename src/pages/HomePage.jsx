@@ -77,15 +77,14 @@ export default function HomePage() {
       gap="3rem"
       px={{ sm: "1rem", md: "0px" }}
     >
+      {/* asChild: Chakra v3 would drop the motion props if passed through "as" */}
       <Grid
-        as={motion.section}
-        initial="initial"
-        animate="inView"
-        variants={stagger}
+        asChild
         className="home-grid"
         w={{ sm: "100%", md: "80%", lg: "60%", "2xl": "60%", "3xl": "50%" }}
         gap={{ sm: 4, md: 6, lg: 8 }}
       >
+        <motion.section initial="initial" animate="inView" variants={stagger}>
         {categoriesListForSearch.length === 0 ? (
           <Heading
             gridColumnStart={1}
@@ -101,6 +100,7 @@ export default function HomePage() {
         {categoriesSortedAndWithoutHiddenPages.map((category) => (
           <MenuBox category={category} key={category.titleKey} />
         ))}
+        </motion.section>
       </Grid>
     </Flex>
   );

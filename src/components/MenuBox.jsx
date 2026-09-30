@@ -78,17 +78,8 @@ export default function MenuBox({ category }) {
 
   return (
       <GridItem
-          as={motion.div}
-          variants={rotateIn}
-          viewport={{ once: true }}
+          asChild
           cursor="pointer"
-          onClick={handleNavigation}
-          // keyboard and screen reader support: tiles behave like links
-          role="link"
-          tabIndex={0}
-          onKeyDown={(e) => {
-            if (e.key === "Enter") handleNavigation();
-          }}
           _focusVisible={{ outline: "3px solid", outlineColor: colors.darkAccent, outlineOffset: "2px" }}
           colSpan={span}
           border="2px"
@@ -101,38 +92,50 @@ export default function MenuBox({ category }) {
           className={`menu-box span-${span}`}
           rounded="0.75rem"
           p={{ sm: 2, md: 4, lg: 6 }}>
-        <Flex
-            w="100%"
-            flexDirection="row"
-            alignItems="center"
-            justifyContent="space-between">
-          <Box
-              minW={{ sm: "24px", md: "48px", lg: "52px" }}
-              maxW={{ sm: "24px", md: "48px", lg: "52px" }}
-              className={`svg-container ${useColorModeValue(
-                  "light-mode-svg",
-                  "dark-mode-svg"
-              )}`}>
-            {iconSVG}
-          </Box>
-          <Box
-              minW={{ sm: "12px", md: "24px", lg: "28px" }}
-              maxW={{ sm: "12px", md: "24px", lg: "28px" }}
-              className={`svg-container ${useColorModeValue(
-                  "light-mode-svg",
-                  "dark-mode-svg"
-              )}`}>
-            {isExternal ? <DiagonalRightArrowIcon /> : <RightArrowIcon />}
-          </Box>
-        </Flex>
-        <Heading
-            fontSize={{ sm: 11.95, md: 16, lg: 26, xl: 32 }}
-            color={colors.lightBg}
-            w="100%"
-            fontWeight={500}
-            fontFamily="Syne">
-          {title}
-        </Heading>
+        <motion.div
+          variants={rotateIn}
+          viewport={{ once: true }}
+          onClick={handleNavigation}
+          // keyboard and screen reader support: tiles behave like links
+          role="link"
+          tabIndex={0}
+          onKeyDown={(e) => {
+            if (e.key === "Enter") handleNavigation();
+          }}
+        >
+          <Flex
+              w="100%"
+              flexDirection="row"
+              alignItems="center"
+              justifyContent="space-between">
+            <Box
+                minW={{ sm: "24px", md: "48px", lg: "52px" }}
+                maxW={{ sm: "24px", md: "48px", lg: "52px" }}
+                className={`svg-container ${useColorModeValue(
+                    "light-mode-svg",
+                    "dark-mode-svg"
+                )}`}>
+              {iconSVG}
+            </Box>
+            <Box
+                minW={{ sm: "12px", md: "24px", lg: "28px" }}
+                maxW={{ sm: "12px", md: "24px", lg: "28px" }}
+                className={`svg-container ${useColorModeValue(
+                    "light-mode-svg",
+                    "dark-mode-svg"
+                )}`}>
+              {isExternal ? <DiagonalRightArrowIcon /> : <RightArrowIcon />}
+            </Box>
+          </Flex>
+          <Heading
+              fontSize={{ sm: 11.95, md: 16, lg: 26, xl: 32 }}
+              color={colors.lightBg}
+              w="100%"
+              fontWeight={500}
+              fontFamily="Syne">
+            {title}
+          </Heading>
+        </motion.div>
       </GridItem>
   );
 }
