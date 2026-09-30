@@ -23,6 +23,6 @@ update-exam-links)
 - Τίτλοι Καθηγητών --> **src/assets/data/professors.js** (Προσοχή οι τίτλοι πρέπει
   να μεταφράζονται οπότε πρέπει να αλλάζουν σε εκείνο το αρχείο με βάση το
   **src/assets/locales/el/academic_personel.js**.)
-- Ωράρια(Βιβλιοθήκης,Λέσχης,Γραμματειών) --> **src/assets/data/Library.js,RestaurantSchedule.js**
+- Ωράρια(Βιβλιοθήκης,Λέσχης,Γραμματειών) --> **src/assets/data/Library.js, src/pages/RestaurantUniversity.jsx**
 - Ορκωμοσίες(links) --> **src/assets/data/Graduation.js** (Με βάση τα departments όπως αυτά εμφανίζονται στο **src/assets/data/DepNames.js** (bso--> ΒΣΑΣ, ess--> Ευρωπαϊκών Σπουδών
   , esp --> ΕΚΠ, dai --> Εφαρμοσμένη, fin --> Λογιστική, msa --> Μουσικής, eco --> Οικονομικών, bas --> Οργάνωση και Διοίκηση Επιχειρήσεων)
