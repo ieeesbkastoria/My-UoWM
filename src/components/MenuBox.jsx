@@ -116,8 +116,15 @@ export default function MenuBox({ category }) {
           viewport={{ once: true }}
           cursor="pointer"
           onClick={handleSelection}
+          // keyboard and screen reader support: tiles behave like links
+          role="link"
+          tabIndex={0}
+          aria-disabled={isDisabled || undefined}
+          onKeyDown={(e) => {
+            if (e.key === "Enter") handleSelection();
+          }}
+          _focusVisible={{ outline: "3px solid", outlineColor: colors.darkAccent, outlineOffset: "2px" }}
           colSpan={span}
-          role={"group"}
           border="2px"
           display="flex"
           flexDirection="column"
