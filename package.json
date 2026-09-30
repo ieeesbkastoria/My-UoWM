@@ -10,7 +10,7 @@
     "format": "prettier --write \"src/**/*.{js,jsx,ts,tsx,json,md}\""
   },
   "engines": {
-    "node": ">=14.21.3"
+    "node": ">=20"
   },
   "browserslist": {
     "production": [
