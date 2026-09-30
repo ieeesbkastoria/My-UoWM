@@ -41,8 +41,8 @@ import {
   Flex,
   GridItem,
   Heading,
-  useColorModeValue,
 } from "@chakra-ui/react";
+import { useColorModeValue } from "./ui/color-mode";
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import { DiagonalRightArrowIcon, RightArrowIcon } from "../assets/icons";

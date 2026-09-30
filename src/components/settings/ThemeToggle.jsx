@@ -1,8 +1,9 @@
 import {
-    FormLabel,
-    Switch, useColorMode,
-    Text
+  FormLabel,
+  Switch,
+  Text,
 } from "@chakra-ui/react";
+import { useColorMode } from "../ui/color-mode";
 import { useTranslation } from "react-i18next";
 
 export default function ThemeToggle() {

@@ -36,15 +36,15 @@
 
 */
 
-import { Box } from "@chakra-ui/react";
 import {
+  Box,
   Tabs,
   TabList,
   TabPanels,
   Tab,
   TabPanel,
-  useColorModeValue,
 } from "@chakra-ui/react";
+import { useColorModeValue } from "../components/ui/color-mode";
 import { useTranslation } from "react-i18next";
 import ServicesCard from "../components/ServicesCard";
 import { useServices } from "../hooks"

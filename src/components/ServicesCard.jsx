@@ -36,7 +36,8 @@
 
 */
 
-import { Flex, Link, Image, Text, useColorModeValue } from "@chakra-ui/react";
+import { Flex, Link, Image, Text } from "@chakra-ui/react";
+import { useColorModeValue } from "./ui/color-mode";
 import { colors } from "../theme/theme";
 
 export default function ServicesCard({ srv }) {

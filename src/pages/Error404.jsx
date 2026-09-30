@@ -36,7 +36,8 @@
 
 */
 
-import { Box, Button, Text, useColorModeValue } from "@chakra-ui/react";
+import { Box, Button, Text } from "@chakra-ui/react";
+import { useColorModeValue } from "../components/ui/color-mode";
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 

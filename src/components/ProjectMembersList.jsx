@@ -36,7 +36,8 @@
 
 */
 
-import { AccordionItem, AccordionButton, AccordionIcon, AccordionPanel, Box, Divider, Flex, Text, useColorModeValue } from "@chakra-ui/react";
+import { AccordionItem, AccordionButton, AccordionIcon, AccordionPanel, Box, Divider, Flex, Text } from "@chakra-ui/react";
+import { useColorModeValue } from "./ui/color-mode";
 import ProjectMembersCard from "../components/ProjectMembersCard";
 
 export default function ProjectMembersList({ membersList, subsections, heading }) {

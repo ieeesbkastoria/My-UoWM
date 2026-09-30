@@ -43,8 +43,8 @@ import {
   AccordionPanel,
   Text,
   Box,
-  useColorModeValue,
 } from "@chakra-ui/react";
+import { useColorModeValue } from "./ui/color-mode";
 import { colors } from "../theme/theme";
 
 export default function FAQCard({ data }) {

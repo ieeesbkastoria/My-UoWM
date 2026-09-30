@@ -39,7 +39,8 @@
 import { useEffect } from "react";
 import { Outlet, useNavigate, useLocation } from "react-router-dom";
 import myCS from "../assets/images/UoWM.png";
-import { Flex, Box, Heading, Image, useColorModeValue } from "@chakra-ui/react";
+import { Flex, Box, Heading, Image } from "@chakra-ui/react";
+import { useColorModeValue } from "./ui/color-mode";
 import SettingsButton from "./settings/SettingsButton";
 import { Categories } from "../assets/ConfigRoutes";
 import { LeftArrowIcon } from "../assets/icons";

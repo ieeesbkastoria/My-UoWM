@@ -1,4 +1,4 @@
-import { useColorModeValue } from "@chakra-ui/react";
+import { useColorModeValue } from "../../components/ui/color-mode";
 import React from "react";
 import { colors } from "../../theme/theme";
 

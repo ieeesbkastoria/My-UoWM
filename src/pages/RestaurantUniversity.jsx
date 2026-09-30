@@ -3,8 +3,8 @@ import {
   Flex,
   Box,
   Text,
-  useColorModeValue,
 } from "@chakra-ui/react";
+import { useColorModeValue } from "../components/ui/color-mode";
 import { TimeIcon } from "../assets/icons";
 import { useTranslation } from "react-i18next";
 import { menu } from "../assets/data/restaurantMenu";

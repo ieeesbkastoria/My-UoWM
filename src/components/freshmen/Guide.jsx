@@ -1,6 +1,7 @@
 import ReactMarkdown from "react-markdown";
 import { LeftArrowIcon } from "../../assets/icons";
-import { Flex, Divider, Heading, useColorModeValue } from "@chakra-ui/react";
+import { Flex, Divider, Heading } from "@chakra-ui/react";
+import { useColorModeValue } from "../ui/color-mode";
 import { useTranslation } from "react-i18next";
 import { useScrollToTopOnLoad } from "../../hooks/useScrollToTopOnLoad";
 import { colors } from "../../theme/theme";

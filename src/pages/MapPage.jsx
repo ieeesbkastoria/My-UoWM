@@ -36,7 +36,8 @@
 
 */
 import React from 'react';
-import { Flex, Box, useColorModeValue } from "@chakra-ui/react";
+import { Flex, Box } from "@chakra-ui/react";
+import { useColorModeValue } from "../components/ui/color-mode";
 import { useTranslation } from "react-i18next";
 import { colors } from "../theme/theme";
 

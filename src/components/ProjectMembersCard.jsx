@@ -6,9 +6,9 @@ import {
   Box,
   Image,
   Text,
-  useColorModeValue,
   Flex,
 } from "@chakra-ui/react";
+import { useColorModeValue } from "./ui/color-mode";
 import { SocialIcon } from "react-social-icons";
 import { colors } from "../theme/theme";
 

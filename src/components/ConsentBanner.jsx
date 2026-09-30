@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Box, Button, Flex, Text, useColorModeValue } from "@chakra-ui/react";
+import { Box, Button, Flex, Text } from "@chakra-ui/react";
+import { useColorModeValue } from "./ui/color-mode";
 import { useTranslation } from "react-i18next";
 import {
   CONSENT_DENIED,

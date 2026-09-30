@@ -1,4 +1,5 @@
-import { Box, Flex, useColorModeValue } from "@chakra-ui/react";
+import { Box, Flex } from "@chakra-ui/react";
+import { useColorModeValue } from "../components/ui/color-mode";
 import ServicesCard from "../components/ServicesCard";
 import { useTranslation } from "react-i18next";
 import React from 'react';

@@ -36,7 +36,8 @@
 
 */
 import React from 'react';
-import { Flex, Box, Text, Button, useColorModeValue } from "@chakra-ui/react";
+import { Flex, Box, Text, Button } from "@chakra-ui/react";
+import { useColorModeValue } from "../components/ui/color-mode";
 import { useTranslation } from "react-i18next";
 import { TimeIcon, PhoneIcon } from "../assets/icons";
 import { LIBRARY_OPENING_HOURS, LIBRARY_PHONE_LIST } from "../assets/data/Library";

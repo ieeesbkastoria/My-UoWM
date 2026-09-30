@@ -1,6 +1,7 @@
 import React from "react";
 import { RightArrowIcon } from "../../assets/icons";
-import { Flex, Spacer, Heading, useColorModeValue } from "@chakra-ui/react";
+import { Flex, Spacer, Heading } from "@chakra-ui/react";
+import { useColorModeValue } from "../ui/color-mode";
 import { colors } from "../../theme/theme";
 
 const GuideButton = ({ text, guidePath, onClick }) => {
