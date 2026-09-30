@@ -69,6 +69,7 @@ export default function ServicesCard({ srv }) {
       >
         <Image
           src={srv.imgUrl}
+          alt=""
           width="60px"
           height="60px"
           borderRadius="full"

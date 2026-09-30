@@ -46,12 +46,12 @@ export default function ProjectMembersCard({ data }) {
             color={SelectItemColor()}
             fontFamily="Syne"
             border="none"
-            alt="profPic"
             overflow="hidden"
             gap={3}
           >
             <Image
               src={data.img}
+              alt=""
               width="60px"
               height="60px"
               borderRadius="full"
