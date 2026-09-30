@@ -38,7 +38,7 @@
 import React from 'react';
 import { Flex, Box, Text, Button, useColorModeValue } from "@chakra-ui/react";
 import { useTranslation } from "react-i18next";
-import { TimeIcon, PhoneIcon } from "@chakra-ui/icons";
+import { TimeIcon, PhoneIcon } from "../assets/icons";
 import { LIBRARY_OPENING_HOURS, LIBRARY_PHONE_LIST } from "../assets/data/Library";
 import { colors } from "../theme/theme";
 
@@ -92,7 +92,7 @@ export default function LibraryPage() {
             color={useColorModeValue(colors.lightBg, "black")}
           >
             <Flex flexDirection={"row"} alignItems="center">
-              <TimeIcon w={30} h={30} />
+              <TimeIcon size={30} />
               <Text
                 fontSize={{ base: "lg", lg: "2xl" }}
                 ml="1rem"
@@ -157,7 +157,7 @@ export default function LibraryPage() {
             fontSize={{ base: "md", lg: "2xl" }}
           >
             <Flex flexDirection={"row"} justifyContent="center">
-              <PhoneIcon w={27} h={27} />
+              <PhoneIcon size={27} />
               <Text
                 fontSize={{ base: "lg", lg: "2xl" }}
                 ml="1rem"

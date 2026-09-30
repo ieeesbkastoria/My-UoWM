@@ -18,6 +18,8 @@ import CloseIcon from "./CloseIcon";
 import RightArrowIcon from "./RightArrowIcon";
 import DiagonalRightArrowIcon from "./DiagonalRightArrowIcon";
 import DepAnnounceIcon from "./DepAnnounceIcon";
+import TimeIcon from "./TimeIcon";
+import PhoneIcon from "./PhoneIcon";
 export {
   GraduationIcon,
   ExamsTestIcon,
@@ -39,4 +41,6 @@ export {
   RightArrowIcon,
   DiagonalRightArrowIcon,
   DepAnnounceIcon,
+  TimeIcon,
+  PhoneIcon,
 };

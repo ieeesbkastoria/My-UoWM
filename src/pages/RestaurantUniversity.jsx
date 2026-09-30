@@ -5,7 +5,7 @@ import {
   Text,
   useColorModeValue,
 } from "@chakra-ui/react";
-import { TimeIcon } from "@chakra-ui/icons";
+import { TimeIcon } from "../assets/icons";
 import { useTranslation } from "react-i18next";
 import { menu } from "../assets/data/restaurantMenu";
 import { dayKeys, greekDays, englishDays } from "../utils/days";
@@ -210,7 +210,7 @@ export default function RestaurantUniversity() {
             color={useColorModeValue(colors.lightBg, "black")}
           >
             <Flex alignItems="center">
-              <TimeIcon w={30} h={30} />
+              <TimeIcon size={30} />
               <Text ml="1rem" fontSize={{ base: "lg", lg: "2xl" }} fontWeight="bold">
                 {t("orario")}
               </Text>
