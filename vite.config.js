@@ -21,13 +21,9 @@ export default defineConfig({
             {
               name: 'chakra',
               test: nodeModules(
-                '@chakra-ui', '@emotion', 'framer-motion', 'motion-dom', 'motion-utils',
-                '@zag-js', '@popperjs', 'react-remove-scroll', 'react-remove-scroll-bar',
-                'react-focus-lock', 'focus-lock', 'react-clientside-effect', 'react-fast-compare',
-                'aria-hidden', 'use-callback-ref', 'use-sidecar', 'react-style-singleton',
-                'get-nonce', 'detect-node-es', 'tslib', 'stylis', 'hoist-non-react-statics',
-                'copy-to-clipboard', 'toggle-selection', 'framesync', 'lodash.mergewith',
-                'color2k', 'react-is'
+                '@chakra-ui', '@ark-ui', '@zag-js', '@pandacss', '@emotion', 'next-themes',
+                'stylis', 'hoist-non-react-statics', 'react-is',
+                'framer-motion', 'motion-dom', 'motion-utils'
               ),
             },
             {
