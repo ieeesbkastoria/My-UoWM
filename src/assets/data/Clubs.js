@@ -1,6 +1,9 @@
 import klsImg from "../images/KLS.webp";
 import SPFImg from "../images/SPF.webp";
 import MusicImg from "../images/MusicTeam.png";
+import ieeeImg from "../images/IEEE.webp";
+import esnImg from "../images/ESN.webp";
+import skfImg from "../images/SKF.webp";
 export const ClubsData = [
     {
         tabNameKey: "student_clubs",
@@ -9,13 +12,12 @@ export const ClubsData = [
             {
                 titleKey: "IEEEStydentBranch",
                 url: "https://www.instagram.com/ieeesbkastoria?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
-                imgUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQukwUoTZ9s227DbAgGLkuuxv9I5G7uYHRvhg&s",
+                imgUrl: ieeeImg,
             },
             {
                 titleKey: "ErasmusStudentClub",
                 url: "https://www.instagram.com/esn.westernmacedonia?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
-                imgUrl:
-                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKzQeBx8Zga6TlFdUP-PYbjcq4U2BlKjvnyg&s",
+                imgUrl: esnImg,
             },
             {
                 titleKey: "KastoriaLinuxSociaty",
@@ -30,8 +32,7 @@ export const ClubsData = [
             {
                 titleKey: "SyllogosKritikwnKastorias",
                 url: "https://www.instagram.com/skf.kastorias?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
-                imgUrl:
-                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC0V-Pkpuee_4G6bzkHJwLiLlprh0w4LVyDQ&s",
+                imgUrl: skfImg,
             },
             {
                 titleKey: "MousikhOmada",
