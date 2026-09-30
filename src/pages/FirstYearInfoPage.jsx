@@ -36,16 +36,21 @@
 
 */
 import { Divider, Flex } from "@chakra-ui/react";
-import React from "react";
+import React, { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import Guide from "../components/freshmen/Guide.jsx";
 import GuideButton from "../components/freshmen/GuideButton.jsx";
 import { useGuidesMdData } from "../hooks/useGuidesMdData.js";
 import { colors } from "../theme/theme";
 function ButtonListPage() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { guideMd, firstYearGuidesTranslated, fetchGuideByPath, setGuideMd } =
     useGuidesMdData();
+
+  // An open guide is in the old language, so go back to the list
+  useEffect(() => {
+    setGuideMd("");
+  }, [i18n.language, setGuideMd]);
 
   return (
     <>

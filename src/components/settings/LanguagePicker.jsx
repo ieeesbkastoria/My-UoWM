@@ -36,7 +36,7 @@
 
 */
 import { Flex, Box, useBreakpointValue } from "@chakra-ui/react";
-import i18n from "../../i18n";
+import { useTranslation } from "react-i18next";
 
 function GreekFlag({ onClick, isActive }) {
   const widthOfSvg = useBreakpointValue({ base: "32px", md: "54px" });
@@ -54,19 +54,17 @@ function UKFlag({ onClick, isActive }) {
 
 
 function LanguagePicker() {
+  const { t, i18n } = useTranslation();
   const changeLanguage = (lng) => {
     if (i18n.language === lng) {
       //can react somehow to this, user mistakenly clicked the same language
       return;
     };
+    // i18n.js saves the choice so it is kept after a refresh
     i18n.changeLanguage(lng);
-    //in order to keep the language after refresh
-    localStorage.setItem("preferred_language", lng);
-    // It is needed to fetch the translated assets
-    document.location.reload();
   }
   return (<Flex mb={"0.5rem"} justifyContent={"center"} alignItems={"center"} columnGap={"2rem"}>
-    {i18n.t("change_language")}
+    {t("change_language")}
     <GreekFlag isActive={i18n.language === "el"} onClick={() => changeLanguage("el")} />
     <UKFlag isActive={i18n.language === "en"} onClick={() => changeLanguage("en")} />
   </Flex>);

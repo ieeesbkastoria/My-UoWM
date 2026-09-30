@@ -36,13 +36,12 @@
 
 */
 import { Routes, Route } from "react-router-dom";
-import { lazy, useEffect, Suspense } from "react";
+import { lazy, Suspense } from "react";
 import { Center, Spinner } from "@chakra-ui/react";
 import HomePage from "./pages/HomePage";
 import Header from "./components/Header";
 import ConsentBanner from "./components/ConsentBanner";
 import { Categories } from "./assets/ConfigRoutes";
-import i18n from "./i18n";
 import { colors } from "./theme/theme";
 
 const FAQSettingsPage = lazy(() => import("./pages/FAQSettingsPage"));
@@ -56,16 +55,6 @@ const PageFallback = () => (
 );
 
 function App() {
-  useEffect(() => {
-    const storedLanguage = localStorage.getItem("preferred_language");
-    if (!storedLanguage) {
-      i18n.changeLanguage("el");
-      localStorage.setItem("preferred_language", "el");
-    } else {
-      i18n.changeLanguage(storedLanguage);
-    }
-  }, []);
-
   const internalCategories = Categories.filter(
     ({ hide, isExternal }) => !hide && !isExternal
   );
