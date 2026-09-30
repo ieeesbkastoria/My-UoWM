@@ -36,7 +36,7 @@
 
 */
 
-import { Box, Text } from "@chakra-ui/react";
+import { Box, Button, Text, useColorModeValue } from "@chakra-ui/react";
 import { useNavigate } from "react-router-dom";
 import i18n from "../i18n";
 
@@ -57,18 +57,16 @@ function Error404() {
         <br />
         <br />
         
-        <button 
-            onClick={()=>{navigate('/')}} 
-            style={{ 
-                backgroundColor: "",
-                color: "black", 
-                transition: "color 0.3s" 
-            }}
-            onMouseOver={(e) => e.target.style.color = 'blue'} 
-            onMouseOut={(e) => e.target.style.color = 'black'} 
+        <Button
+          variant="link"
+          fontSize="inherit"
+          fontWeight="normal"
+          color={useColorModeValue("black", "white")}
+          _hover={{ color: "blue.500" }}
+          onClick={() => navigate("/")}
         >
-            {i18n.t("go_to_homepage")}   
-        </button>
+          {i18n.t("go_to_homepage")}
+        </Button>
                 
       </Text>
     </Box>
