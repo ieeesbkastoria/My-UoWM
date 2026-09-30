@@ -37,6 +37,8 @@
 */
 
 
+import placeholderPhoto from "../images/personphoto-1.jpg";
+
 const projectMembers = [
   {
     nameKey: "apostolidis",
@@ -61,7 +63,7 @@ const projectMembers = [
     socialMedia:
       "https://www.linkedin.com/in/konstantinos-konstantinidis-0b27a618a/",
     email: "mailto:it14228@uom.edu.gr",
-    img: "https://www.uom.gr/site/images/personphoto-1.jpg",
+    img: placeholderPhoto,
   },
   {
     nameKey: "bakalis",
@@ -87,13 +89,13 @@ const projectMembers = [
     socialMedia:
       "https://www.linkedin.com/in/%CF%87%CF%81%CE%AE%CF%83%CF%84%CE%BF%CF%82-%CF%86%CE%B1%CE%BD%CE%BF%CF%8D%CF%81%CE%B9%CE%BF%CF%82-%CF%80%CE%B1%CF%84%CF%83%CE%BF%CF%8D%CF%81%CE%B1%CF%82-3abb11250/",
     email: "mailto:xristos.patsoyras@gmail.com",
-    img: "https://www.uom.gr/site/images/personphoto-1.jpg",
+    img: placeholderPhoto,
   },
   {
     nameKey: "fakidis",
     socialMedia: "https://www.linkedin.com/in/fakidis-georgios-4a344a224/",
     email: "mailto:fakidis.george1@gmail.com",
-    img: "https://www.uom.gr/site/images/personphoto-1.jpg",
+    img: placeholderPhoto,
   },
 ];
 
