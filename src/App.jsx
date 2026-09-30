@@ -40,6 +40,7 @@ import { lazy, useEffect, Suspense } from "react";
 import { Center, Spinner } from "@chakra-ui/react";
 import HomePage from "./pages/HomePage";
 import Header from "./components/Header";
+import ConsentBanner from "./components/ConsentBanner";
 import { Categories } from "./assets/ConfigRoutes";
 import i18n from "./i18n";
 import { colors } from "./theme/theme";
@@ -89,6 +90,7 @@ function App() {
           <Route path="/*" element={<Error404 />} />
         </Route>
       </Routes>
+      <ConsentBanner />
     </Suspense>
   );
 }

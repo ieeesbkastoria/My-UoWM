@@ -49,6 +49,9 @@ import App from "./App";
 import { BrowserRouter } from "react-router-dom";
 import { DepartmentProvider } from "./contexts/departmentContext";
 import "./i18n";
+import { initAnalytics } from "./analytics";
+
+initAnalytics();
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
