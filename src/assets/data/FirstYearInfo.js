@@ -63,7 +63,7 @@ const guides = {
         guidePath: registration_application,
       },
       {
-        textKey: "UoWM Register",
+        textKey: "uowm_register_title",
         guidePath: uowm_register,
       },
       {
@@ -88,7 +88,7 @@ const guides = {
       textKey: "registration_application_title",
       guidePath: en_registration_application,
     }, {
-      textKey: "UoWM Register",
+      textKey: "uowm_register_title",
       guidePath: en_uom_register,
 
     }, {

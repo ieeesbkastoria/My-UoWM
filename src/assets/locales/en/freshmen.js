@@ -19,6 +19,7 @@ export default {
   return_to_guides_list: "Return to guides list",
   registration_application_title:
     "Registration application for successful candidates",
+  uowm_register_title: "Login to UoWM Register",
   institutional_account_title: "Institutional account",
   academic_email_activation_title: "Activate academic email",
   academic_id_title: "Academic ID",

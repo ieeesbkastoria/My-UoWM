@@ -18,6 +18,7 @@ export default {
   boarding_guide: boarding,
   return_to_guides_list: "Επιστροφή στη λίστα οδηγών",
   registration_application_title: "Αίτηση εγγραφής επιτυχόντα/ούσας",
+  uowm_register_title: "Είσοδος στο UoWM Register",
   institutional_account_title: "Ιδρυματικός λογαριασμός",
   academic_email_activation_title: "Ενεργοποίηση ακαδημαϊκού email",
   academic_id_title: "Ακαδημαϊκή ταυτότητα",
