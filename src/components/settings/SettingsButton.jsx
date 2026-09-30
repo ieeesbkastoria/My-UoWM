@@ -45,11 +45,11 @@ import { SettingsIcon } from "../../assets/icons";
 import { SettingsDrawer } from "./SettingsDrawer";
 export default function MenuButton() {
   const { isOpen, onOpen, onClose } = useDisclosure();
+  // Close the drawer when the user presses the browser's back button
   useEffect(() => {
-    window.addEventListener("popstate", () => {
-      onClose();
-    });
-  }, );
+    window.addEventListener("popstate", onClose);
+    return () => window.removeEventListener("popstate", onClose);
+  }, [onClose]);
 
   const handleClick = () => {
     window.history.pushState(null, "", "/");
