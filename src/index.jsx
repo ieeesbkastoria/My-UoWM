@@ -53,6 +53,17 @@ import { initAnalytics } from "./analytics";
 
 initAnalytics();
 
+// Older versions registered a service worker that did nothing but open a cache.
+// Remove it from browsers that still have it installed.
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker
+    .getRegistrations()
+    .then((registrations) => registrations.forEach((r) => r.unregister()));
+}
+if ("caches" in window) {
+  caches.delete("myUoMCache_V1");
+}
+
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <StrictMode>
