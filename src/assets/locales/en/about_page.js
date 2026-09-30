@@ -1,6 +1,5 @@
 export default {
-    about_title: "myUoM Mobile App",
-    about_version: "Version V1.3.0",
-    about_find_us_on_socials: "Find us on Social Media",
-    about_project_members_title: "Development Team Members"
+    about_version: "Version {{version}}",
+    about_team_mycs: "The myCS.uowm development team",
+    about_team_myuom: "The myUoM development team",
 }

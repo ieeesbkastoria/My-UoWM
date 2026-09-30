@@ -61,7 +61,7 @@ function AboutSettingsPage() {
       <Text marginTop="1em" fontSize={{ sm: 26, md: 30, lg: 34, xl: 38 }}>
         myCS.uowm
         <br />
-        Έκδοση v2.0.0
+        {t("about_version", { version: "v2.0.0" })}
         <br />
         <br />
       </Text>
@@ -81,11 +81,11 @@ function AboutSettingsPage() {
             templateRows={{ sm: "1fr" }}
           >
             <ProjectMembersList
-              heading="Η ομάδα ανάπτυξης του myCS.uowm"
+              heading={t("about_team_mycs")}
               subsections={UoWMMembers}
             />
             <ProjectMembersList
-              heading="Η ομάδα ανάπτυξης του myUoM"
+              heading={t("about_team_myuom")}
               membersList={membersData.map(({ nameKey, ...member }) => ({
                 ...member,
                 name: t(nameKey),
