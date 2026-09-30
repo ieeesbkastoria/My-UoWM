@@ -53,64 +53,63 @@ import en_eudoxus_books from "./guides/en/eudoxus_books.md";
 import en_open_eclass from "./guides/en/open_eclass.md";
 import en_boarding from "./guides/en/boarding.md";
 
-import i18n from "../../i18n";
 
 
 const guides = {
   el:
     [
       {
-        text: i18n.t("registration_application_title"),
+        textKey: "registration_application_title",
         guidePath: registration_application,
       },
       {
-        text: i18n.t("UoWM Register"),
+        textKey: "UoWM Register",
         guidePath: uowm_register,
       },
       {
-        text: i18n.t("institutional_account_title"),
+        textKey: "institutional_account_title",
         guidePath: institutional_account,
       },
       {
-        text: i18n.t("academic_email_activation_title"),
+        textKey: "academic_email_activation_title",
         guidePath: academic_email_activation,
       },
-      { text: i18n.t("academic_id_title"), guidePath: academic_id },
+      { textKey: "academic_id_title", guidePath: academic_id },
       {
-        text: i18n.t("eudoxus_books_title"),
+        textKey: "eudoxus_books_title",
         guidePath: eudoxus_books,
       },
-      { text: i18n.t("open_eclass_title"), guidePath: open_eclass },
-      { text: i18n.t("boarding_title"), guidePath: boarding },
+      { textKey: "open_eclass_title", guidePath: open_eclass },
+      { textKey: "boarding_title", guidePath: boarding },
     ],
   en: [
 
     {
-      text: i18n.t("registration_application_title"),
+      textKey: "registration_application_title",
       guidePath: en_registration_application,
     }, {
-      text: i18n.t("UoWM Register"),
+      textKey: "UoWM Register",
       guidePath: en_uom_register,
 
     }, {
-      text: i18n.t("institutional_account_title"),
+      textKey: "institutional_account_title",
       guidePath: en_institutional_account,
 
     },
     {
-      text: i18n.t("academic_email_activation_title"),
+      textKey: "academic_email_activation_title",
       guidePath: en_academic_email_activation,
     }, {
-      text: i18n.t("academic_id_title"),
+      textKey: "academic_id_title",
       guidePath: en_academic_id,
     }, {
-      text: i18n.t("eudoxus_books_title"),
+      textKey: "eudoxus_books_title",
       guidePath: en_eudoxus_books,
     }, {
-      text: i18n.t("open_eclass_title"),
+      textKey: "open_eclass_title",
       guidePath: en_open_eclass,
     }, {
-      text: i18n.t("boarding_title"),
+      textKey: "boarding_title",
       guidePath: en_boarding,
     }
   ]

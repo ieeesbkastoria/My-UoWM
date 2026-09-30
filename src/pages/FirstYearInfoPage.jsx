@@ -37,11 +37,13 @@
 */
 import { Divider, Flex } from "@chakra-ui/react";
 import React from "react";
+import { useTranslation } from "react-i18next";
 import Guide from "../components/freshmen/Guide.jsx";
 import GuideButton from "../components/freshmen/GuideButton.jsx";
 import { useGuidesMdData } from "../hooks/useGuidesMdData.js";
 import { colors } from "../theme/theme";
 function ButtonListPage() {
+  const { t } = useTranslation();
   const { guideMd, firstYearGuidesTranslated, fetchGuideByPath, setGuideMd } =
     useGuidesMdData();
 
@@ -64,7 +66,7 @@ function ButtonListPage() {
             {firstYearGuidesTranslated.map((item, index) => (
               <React.Fragment key={`guide-${index}`}>
                 <GuideButton
-                  text={item.text}
+                  text={t(item.textKey)}
                   guidePath={item.guidePath}
                   onClick={fetchGuideByPath}
                 />
