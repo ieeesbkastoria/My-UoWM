@@ -39,6 +39,10 @@
 import { StrictMode } from "react";
 import { ChakraProvider } from "@chakra-ui/react";
 import ReactDOM from "react-dom/client";
+import "@fontsource/syne/400.css";
+import "@fontsource/syne/500.css";
+import "@fontsource/syne/600.css";
+import "@fontsource/syne/700.css";
 import "./index.css";
 import theme from "./theme/theme";
 import App from "./App";
