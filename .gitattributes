@@ -15,3 +15,9 @@
 *.jpg binary
 *.jpeg binary
 *.ico binary
+*.webp binary
+*.gif binary
+*.woff binary
+*.woff2 binary
+*.pdf binary
+*.docx binary
