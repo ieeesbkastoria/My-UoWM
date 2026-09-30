@@ -134,6 +134,7 @@ export function SettingsDrawer({ isOpen, onClose }) {
                             </a>
                             {/* Reload so an already loaded GA script is dropped and the banner asks again */}
                             <SettingsOption
+                                as="button"
                                 Icon={FaCookieBite}
                                 onClick={() => {
                                     resetConsent();
