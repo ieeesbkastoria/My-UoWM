@@ -6,7 +6,6 @@ import { useDepName } from './useDepName';
 import { useSecretary } from './useSecretary';
 import { useFAQData } from './useFAQData';
 import { useSocialMediaURLs } from './useSocialMediaURLs';
-import { useAnnouncementLink } from './useAnnouncementLink';
 import { useScheduleData } from './useScheduleData';
 import { useDepartments } from './useDepartments';
 import { useClubs } from './useClubs';
@@ -19,7 +18,6 @@ export {
     useSecretary,
     useFAQData,
     useSocialMediaURLs,
-    useAnnouncementLink,
     useScheduleData,
     useDepartments,
     useClubs,
