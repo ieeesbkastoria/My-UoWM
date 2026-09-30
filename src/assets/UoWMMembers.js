@@ -1,11 +1,11 @@
-import BergadosImg from '../assets/images/DimitriosIBergados.jpg';
-import GiannisKeppas from '../assets/images/GiannisKeppas.jpg';
-import panagiotatax from '../assets/images/panagiotatax.jpg';
-import GiorgosKokkinos from '../assets/images/GiorgosKokkinos.jpg';
-import sotiris from '../assets/images/sotiris.jpg';
-import DimPapakonstantinou from '../assets/images/Papakonstantinou.jpg';
-import VanaP from '../assets/images/VanaP.jpeg';
-import Michadasis from '../assets/images/Michadasis.jpg'
+import BergadosImg from '../assets/images/DimitriosIBergados.webp';
+import GiannisKeppas from '../assets/images/GiannisKeppas.webp';
+import panagiotatax from '../assets/images/panagiotatax.webp';
+import GiorgosKokkinos from '../assets/images/GiorgosKokkinos.webp';
+import sotiris from '../assets/images/sotiris.webp';
+import DimPapakonstantinou from '../assets/images/Papakonstantinou.webp';
+import VanaP from '../assets/images/VanaP.webp';
+import Michadasis from '../assets/images/Michadasis.webp'
 
 const UoWMMemberGroups = [
   {
