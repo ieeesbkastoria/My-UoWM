@@ -208,6 +208,9 @@ const resources = {
   },
 };
 const defaultLang = localStorage.getItem("preferred_language")
+i18n.on("languageChanged", (lng) => {
+  document.documentElement.lang = lng;
+});
 i18n.use(initReactI18next).init({
   // debug: true,
   resources,
