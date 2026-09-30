@@ -9,7 +9,7 @@ import { TimeIcon } from "../assets/icons";
 import { useTranslation } from "react-i18next";
 import { menu } from "../assets/data/restaurantMenu";
 import { dayKeys, greekDays, englishDays } from "../utils/days";
-import { getPreviousWeekKey } from "../utils/date";
+import { getCurrentWeekKey } from "../utils/date";
 import { colors } from "../theme/theme";
 
 export default function RestaurantUniversity() {
@@ -18,7 +18,7 @@ export default function RestaurantUniversity() {
     window.scrollTo(0, 0);
   }, []);
 
-  const weekKey = getPreviousWeekKey();
+  const weekKey = getCurrentWeekKey();
   const dayKey = dayKeys[new Date().getDay()];
   const todayMenu = menu[weekKey][dayKey];
   const lang = i18n.language === "el" ? "gr" : "en";

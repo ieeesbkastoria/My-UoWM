@@ -2,6 +2,9 @@
 
 export const menu = {
   cycleWeeks: 2,
+  // A Monday on which the restaurant served week 1. Update it whenever the
+  // restaurant restarts the cycle (e.g. after the summer or Christmas break).
+  cycleStart: '2026-09-28',
   breakfast: {
     drinks: { gr: ["Τσάι", "Γάλα", "Χυμός"], en: ["Tea", "Milk", "Juice"] },
     spreads: { gr: ["Μαρμελάδα 2 είδη", "Μέλι", "Βούτυρο", "Μαργαρίνη", "Τυρί Edam", "Ζαμπόν"], en: ["Jam (2 varieties)", "Honey", "Butter", "Margarine", "Edam Cheese", "Ham"] },
