@@ -19,6 +19,7 @@ import {
     FaGitlab,
     FaBook,
     FaRegComment,
+    FaCookieBite,
 } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import { CloseIcon } from "../../assets/icons";
@@ -27,6 +28,7 @@ import LanguagePicker from "./LanguagePicker";
 import SettingsOption from "./SettingsOption";
 import ThemeToggle from "./ThemeToggle";
 import { colors } from "../../theme/theme";
+import { resetConsent } from "../../analytics";
 
 export function SettingsDrawer({ isOpen, onClose }) {
     const handleShare = (e) => {
@@ -130,6 +132,15 @@ export function SettingsDrawer({ isOpen, onClose }) {
                             >
                                 <SettingsOption Icon={FaRegComment} onClick={onClose} text={i18n.t("form_feedback")} />
                             </a>
+                            {/* Reload so an already loaded GA script is dropped and the banner asks again */}
+                            <SettingsOption
+                                Icon={FaCookieBite}
+                                onClick={() => {
+                                    resetConsent();
+                                    window.location.reload();
+                                }}
+                                text={i18n.t("consent_settings")}
+                            />
                         </Box>
                     </Box>
                 </DrawerBody>
