@@ -35,40 +35,35 @@
     -Fakidis
 
 */
-import i18n from "../../i18n"
 const data = [
   {
-    question: i18n.t("qu1"),
-    panel: i18n.t("ans1"),
+    questionKey: "qu1",
+    answerKey: "ans1",
   },
   {
-    question: i18n.t("qu2"),
-    panel: i18n.t("ans2"),
+    questionKey: "qu2",
+    answerKey: "ans2",
   },
   {
-    question: i18n.t("qu3"),
-    panel:
-      i18n.t("ans3"),
+    questionKey: "qu3",
+    answerKey: "ans3",
   },
   {
-    question: i18n.t("qu4"),
-    panel:
-      i18n.t("ans4"),
+    questionKey: "qu4",
+    answerKey: "ans4",
   },
   {
-    question: i18n.t("qu5"),
-    panel:
-      i18n.t("ans5"),
+    questionKey: "qu5",
+    answerKey: "ans5",
   },
   {
     
-    question: i18n.t("qu6"),
-    panel:
-      i18n.t("ans6"),
+    questionKey: "qu6",
+    answerKey: "ans6",
   },
   {
-    question: i18n.t("qu7"),
-    panel: i18n.t("ans7"),
+    questionKey: "qu7",
+    answerKey: "ans7",
   },
 ];
 

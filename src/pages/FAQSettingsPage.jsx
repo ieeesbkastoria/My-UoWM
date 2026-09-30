@@ -62,9 +62,12 @@ export default function FAQSettingsPage() {
         </Text>
       </Box>
       <Accordion allowToggle>
-        {questionsAndAnswers.map((questionsAndAnswers) => {
-          return <FAQCard data={questionsAndAnswers} key={questionsAndAnswers.question} />;
-        })}
+        {questionsAndAnswers.map(({ questionKey, answerKey }) => (
+          <FAQCard
+            data={{ question: t(questionKey), panel: t(answerKey) }}
+            key={questionKey}
+          />
+        ))}
       </Accordion>
     </Box>
   );
