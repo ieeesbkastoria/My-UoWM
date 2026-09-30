@@ -6,6 +6,10 @@ import { colors } from "../../theme/theme";
 const GuideButton = ({ text, guidePath, onClick }) => {
   return (
     <Flex
+      as="button"
+      type="button"
+      w="100%"
+      textAlign="left"
       align="center"
       color="red"
       paddingY={5}
@@ -14,6 +18,8 @@ const GuideButton = ({ text, guidePath, onClick }) => {
       paddingX={4}
     >
       <Heading
+        as="span"
+        display="block"
         fontSize={{ sm: 16, md: 18, lg: 20 }}
         w="100%"
         color={useColorModeValue("black", colors.lightBg)}

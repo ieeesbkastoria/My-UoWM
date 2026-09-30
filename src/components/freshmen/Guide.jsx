@@ -23,6 +23,9 @@ const Guide = ({ guideContent, onClick }) => {
         opacity={1}
       />
       <Flex
+        as="button"
+        type="button"
+        textAlign="left"
         direction="row"
         paddingY={5}
         paddingX={4}
@@ -35,6 +38,8 @@ const Guide = ({ guideContent, onClick }) => {
           stroke={useColorModeValue("black", colors.lightBg)}
         />
         <Heading
+          as="span"
+          display="block"
           paddingLeft={4}
           w="100%"
           fontSize={{ sm: 18, md: 22, lg: 26, xl: 32 }}
