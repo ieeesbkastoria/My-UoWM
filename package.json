@@ -51,5 +51,8 @@
     "prettier": "^3.8.3",
     "vite": "^6.3.4",
     "vitest": "^3.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
   }
 }
