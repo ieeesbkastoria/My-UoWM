@@ -5,6 +5,13 @@ import i18n from "../../i18n";
 import { useScrollToTopOnLoad } from "../../hooks/useScrollToTopOnLoad";
 import { colors } from "../../theme/theme";
 
+// react-markdown >= 9 dropped the linkTarget prop
+const markdownComponents = {
+  a: ({ node, ...props }) => (
+    <a {...props} target="_blank" rel="noopener noreferrer" />
+  ),
+};
+
 const Guide = ({ guideContent, onClick }) => {
   useScrollToTopOnLoad();
   return (
@@ -53,7 +60,9 @@ const Guide = ({ guideContent, onClick }) => {
         w={{ sm: "100%", md: "90%", lg: "80%", "2xl": "60%", "3xl": "50%" }}
       >
         <div className="markdown-body">
-          <ReactMarkdown linkTarget="_blank">{guideContent}</ReactMarkdown>
+          <ReactMarkdown components={markdownComponents}>
+            {guideContent}
+          </ReactMarkdown>
         </div>
       </Flex>
     </Flex>
