@@ -35,7 +35,6 @@
     -Fakidis
 
 */
-import i18n from "../../i18n";
 
 export const DEPARTMENT_CODES = {
   INFORMATICS: "cs",
@@ -44,6 +43,6 @@ export const DEPARTMENT_CODES = {
 export const DEPARTMENTS = [
   {
     code: DEPARTMENT_CODES.INFORMATICS,
-    name: i18n.t("cs_department"),
+    nameKey: "cs_department",
   }
 ];
