@@ -17,7 +17,7 @@ const GuideButton = ({ text, guidePath, onClick }) => {
         fontSize={{ sm: 16, md: 18, lg: 20 }}
         w="100%"
         color={useColorModeValue("black", colors.lightBg)}
-        fontWeight="mormal"
+        fontWeight="normal"
         fontFamily="Syne"
         userSelect="none"
       >

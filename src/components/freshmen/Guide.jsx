@@ -39,7 +39,7 @@ const Guide = ({ guideContent, onClick }) => {
           w="100%"
           fontSize={{ sm: 18, md: 22, lg: 26, xl: 32 }}
           color={useColorModeValue("black", colors.lightBg)}
-          fontWeight="mormal"
+          fontWeight="normal"
           fontFamily="Syne"
           userSelect="none"
         >
