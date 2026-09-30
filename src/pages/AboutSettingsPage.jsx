@@ -47,8 +47,10 @@ import membersData from "../assets/data/projectMembers";
 import UoWMMembers from "../assets/UoWMMembers";
 import ProjectMembersList from "../components/ProjectMembersList";
 import { motion } from "framer-motion";
+import { useTranslation } from "react-i18next";
 
 function AboutSettingsPage() {
+  const { t } = useTranslation();
   return (
     <Box
       align="center"
@@ -84,7 +86,10 @@ function AboutSettingsPage() {
             />
             <ProjectMembersList
               heading="Η ομάδα ανάπτυξης του myUoM"
-              membersList={membersData}
+              membersList={membersData.map(({ nameKey, ...member }) => ({
+                ...member,
+                name: t(nameKey),
+              }))}
             />
             
           </Grid>

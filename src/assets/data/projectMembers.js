@@ -36,62 +36,61 @@
 
 */
 
-import i18n from "../../i18n"
 
 const projectMembers = [
   {
-    name: i18n.t("apostolidis"),
+    nameKey: "apostolidis",
     socialMedia: "https://www.linkedin.com/in/geoapos/",
     email: "mailto:geoapostolidis999@gmail.com",
     img: "https://opensource.uom.gr/myuom_members_pics/apostolidis.jpg",
   },
   {
-    name: i18n.t("davios"),
+    nameKey: "davios",
     socialMedia: "https://www.linkedin.com/in/evaggelos-davios/",
     email: "mailto:evaggelosdavios@gmail.com",
     img: "https://opensource.uom.gr/myuom_members_pics/davios.jpg",
   },
   {
-    name: i18n.t("iosifidis"),
+    nameKey: "iosifidis",
     socialMedia: "https://www.linkedin.com/in/eiosifidis/",
     email: "mailto:eiosifidis@gmail.com",
     img: "https://opensource.uom.gr/myuom_members_pics/iosifidis.jpg",
   },
   {
-    name: i18n.t("konstantinidis"),
+    nameKey: "konstantinidis",
     socialMedia:
       "https://www.linkedin.com/in/konstantinos-konstantinidis-0b27a618a/",
     email: "mailto:it14228@uom.edu.gr",
     img: "https://www.uom.gr/site/images/personphoto-1.jpg",
   },
   {
-    name: i18n.t("bakalis"),
+    nameKey: "bakalis",
     socialMedia:
       "https://www.linkedin.com/in/paraskevas-georgios-bakalis-6785591a9/",
     email: "mailto:parismpakalis@gmail.com",
     img: "https://opensource.uom.gr/myuom_members_pics/bakalis.jpg",
   },
   {
-    name: i18n.t("nasis"),
+    nameKey: "nasis",
     socialMedia: "https://www.linkedin.com/in/prodromos-nasis-223ba420b/",
     email: "mailto:prodromos.nasis@gmail.com",
     img: "https://opensource.uom.gr/myuom_members_pics/nasis.jpg",
   },
   {
-    name: i18n.t("omiliadis"),
+    nameKey: "omiliadis",
     socialMedia: "https://www.linkedin.com/in/socratesomiliadis/",
     email: "mailto:socrates@sohub.gr",
     img: "https://opensource.uom.gr/myuom_members_pics/omiliades.jpg",
   },
   {
-    name: i18n.t("patsoyras"),
+    nameKey: "patsoyras",
     socialMedia:
       "https://www.linkedin.com/in/%CF%87%CF%81%CE%AE%CF%83%CF%84%CE%BF%CF%82-%CF%86%CE%B1%CE%BD%CE%BF%CF%8D%CF%81%CE%B9%CE%BF%CF%82-%CF%80%CE%B1%CF%84%CF%83%CE%BF%CF%8D%CF%81%CE%B1%CF%82-3abb11250/",
     email: "mailto:xristos.patsoyras@gmail.com",
     img: "https://www.uom.gr/site/images/personphoto-1.jpg",
   },
   {
-    name: i18n.t("fakidis"),
+    nameKey: "fakidis",
     socialMedia: "https://www.linkedin.com/in/fakidis-georgios-4a344a224/",
     email: "mailto:fakidis.george1@gmail.com",
     img: "https://www.uom.gr/site/images/personphoto-1.jpg",
