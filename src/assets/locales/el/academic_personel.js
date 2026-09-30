@@ -12,7 +12,6 @@ export default {
     grammateia: "Γραμματεία:",
     istoselidaGrammateias: "Επισκεφτείτε την ιστοσελίδα της γραμματείας",
     //Τμήματα
-    cs_department: "Πληροφορικής",
     
     //Βαθμίδες καθηγητών
     kosmitoras: "Κοσμήτορας",

@@ -1,16 +1,13 @@
 import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { ChakraProvider } from "@chakra-ui/react";
-import { DepartmentProvider } from "./contexts/departmentContext";
 import App from "./App";
 
 const renderApp = (route = "/") =>
   render(
     <MemoryRouter initialEntries={[route]}>
       <ChakraProvider>
-        <DepartmentProvider>
-          <App />
-        </DepartmentProvider>
+        <App />
       </ChakraProvider>
     </MemoryRouter>
   );

@@ -11,7 +11,6 @@ export default {
     noResults: "No results found",
     grammateia: "Secretariat:",
     istoselidaGrammateias: "Visit secretariat's website",
-    cs_department: "Department of Informatics",
 
     //Professors' ranks
     kosmitoras: "Dean",

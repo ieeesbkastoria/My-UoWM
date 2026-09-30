@@ -47,7 +47,6 @@ import "./index.css";
 import theme from "./theme/theme";
 import App from "./App";
 import { BrowserRouter } from "react-router-dom";
-import { DepartmentProvider } from "./contexts/departmentContext";
 import "./i18n";
 import { initAnalytics } from "./analytics";
 
@@ -68,11 +67,9 @@ const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <StrictMode>
     <BrowserRouter>
-      <DepartmentProvider>
-        <ChakraProvider theme={theme}>
-          <App />
-        </ChakraProvider>
-      </DepartmentProvider>
+      <ChakraProvider theme={theme}>
+        <App />
+      </ChakraProvider>
     </BrowserRouter>
   </StrictMode>
 );

@@ -11,7 +11,6 @@ const el = {
     gitlab_contribute: 'Πηγαίος Κώδικας',
     settings_close: 'Κλείσιμο',
     change_language: 'Αλλαγή Γλώσσας',
-    choose_department: 'Επιλέξτε Τμήμα',
     form_feedback: 'Φόρμα Αξιολόγησης',
 }
 

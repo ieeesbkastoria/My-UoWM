@@ -42,45 +42,32 @@ import {
   GridItem,
   Heading,
   useColorModeValue,
-  useToast,
 } from "@chakra-ui/react";
 import { motion } from "framer-motion";
-import { useMemo } from "react";
 import { useNavigate } from "react-router-dom";
 import { DiagonalRightArrowIcon, RightArrowIcon } from "../assets/icons";
-import { useDepName, useDepartments } from "../hooks";
 import { useTranslation } from "react-i18next";
 import { colors } from "../theme/theme";
 
+const rotateIn = {
+  initial: {
+    rotateX: "180deg",
+    opacity: 0,
+  },
+  inView: {
+    rotateX: "0deg",
+    opacity: 1,
+    transition: {
+      duration: 0.45,
+      ease: "easeIn",
+    },
+  },
+};
+
 export default function MenuBox({ category }) {
   const { t } = useTranslation();
-  const { titleKey, iconSVG, route, span, isExternal, requireSelection } =
-      category;
+  const { titleKey, iconSVG, route, span, isExternal } = category;
   const title = t(titleKey);
-  const { depName, depCode } = useDepName();
-  const departments = useDepartments();
-
-  const toast = useToast();
-  const isDisabled =
-      requireSelection && (!depCode || !departments.some((dep) => dep.code === depCode));
-  const rotateIn = useMemo(
-      () => ({
-        initial: {
-          rotateX: "180deg",
-          opacity: 0,
-        },
-        inView: {
-          rotateX: "0deg",
-          opacity: isDisabled ? 0.6 : 1,
-          transition: {
-            duration: 0.45,
-            ease: "easeIn",
-          },
-        },
-      }),
-      [isDisabled]
-  );
-
   const navigate = useNavigate();
 
   const handleNavigation = () => {
@@ -89,41 +76,18 @@ export default function MenuBox({ category }) {
         : navigate(route);
   };
 
-  const handleSelection = () => {
-    const id = "1";
-    if (requireSelection && !depName) {
-      if (!toast.isActive(id)) {
-        toast({
-          id,
-          title: t("error_title"),
-          description: t("error_description"),
-          status: "error",
-          duration: 5000,
-          isClosable: true,
-          position: "bottom",
-        });
-      }
-    } else {
-      handleNavigation();
-    }
-  };
-
-
   return (
       <GridItem
           as={motion.div}
-          // force remount for isDisabled to take effect (framer motion quirk)
-          key={`${title}-isDisabled-${isDisabled}`}
           variants={rotateIn}
           viewport={{ once: true }}
           cursor="pointer"
-          onClick={handleSelection}
+          onClick={handleNavigation}
           // keyboard and screen reader support: tiles behave like links
           role="link"
           tabIndex={0}
-          aria-disabled={isDisabled || undefined}
           onKeyDown={(e) => {
-            if (e.key === "Enter") handleSelection();
+            if (e.key === "Enter") handleNavigation();
           }}
           _focusVisible={{ outline: "3px solid", outlineColor: colors.darkAccent, outlineOffset: "2px" }}
           colSpan={span}
