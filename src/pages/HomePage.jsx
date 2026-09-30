@@ -40,7 +40,7 @@ import { useState } from "react";
 import { Categories } from "../assets/ConfigRoutes";
 import MenuBox from "../components/MenuBox";
 import { Flex, Grid, Heading } from "@chakra-ui/react";
-import i18n from "../i18n";
+import { useTranslation } from "react-i18next";
 
 import { motion } from "framer-motion";
 const stagger = {
@@ -60,6 +60,7 @@ function filterOutHiddenPages(categories) {
 }
 
 export default function HomePage() {
+  const { t } = useTranslation();
   const [categoriesListForSearch,] =
     useState(Categories);
   const categoriesSorted = sortToPlaceInDefinedOrder(Categories);
@@ -94,7 +95,7 @@ export default function HomePage() {
             fontWeight={500}
             fontFamily="Syne"
           >
-            {i18n.t("search_no_results")}
+            {t("search_no_results")}
           </Heading>
         ) : null}
         {categoriesSortedAndWithoutHiddenPages.map((category) => (

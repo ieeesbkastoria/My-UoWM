@@ -37,12 +37,13 @@
 */
 import React from 'react';
 import { Flex, Box, Text, Button, useColorModeValue } from "@chakra-ui/react";
-import i18n from "../i18n";
+import { useTranslation } from "react-i18next";
 import { TimeIcon, PhoneIcon } from "@chakra-ui/icons";
 import { LIBRARY_OPENING_HOURS, LIBRARY_PHONE_LIST } from "../assets/data/Library";
 import { colors } from "../theme/theme";
 
 export default function LibraryPage() {
+  const { t } = useTranslation();
   React.useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
@@ -98,13 +99,13 @@ export default function LibraryPage() {
                 as="span"
                 fontWeight={"bold"}
               >
-                {i18n.t("orario")}
+                {t("orario")}
               </Text>
             </Flex>
             <Flex mt="1rem" flexDirection={"row"} alignItems="center">
               <Box mx="0.5rem">
                 <Text as="" fontWeight={"bold"}>
-                  {i18n.t("defPar")}
+                  {t("defPar")}
                 </Text>{" "}
               </Box>
               <Box mx="0.5rem">
@@ -115,13 +116,13 @@ export default function LibraryPage() {
             <Flex mt="1rem" flexDirection={"row"} alignItems="center">
               <Box mx="1rem">
                 <Text as="" fontWeight={"bold"}>
-                  {i18n.t("on_weekend")}
+                  {t("on_weekend")}
                 </Text>{" "}
               </Box>
               <Box mx="0.5rem">
                 {LIBRARY_OPENING_HOURS.on_weekend.start
                   ? `${LIBRARY_OPENING_HOURS.on_weekend.start}-${LIBRARY_OPENING_HOURS.on_weekend.end}`
-                  : i18n.t("kleista")}
+                  : t("kleista")}
               </Box>
             </Flex>
           </Flex>
@@ -163,7 +164,7 @@ export default function LibraryPage() {
                 as="span"
                 fontWeight={"bold"}
               >
-                {i18n.t("epikoinonia")}
+                {t("epikoinonia")}
               </Text>
             </Flex>
 
@@ -238,7 +239,7 @@ export default function LibraryPage() {
           }}
           justifyContent="center"
         >
-          {i18n.t("istoselidaVivliothikis")}
+          {t("istoselidaVivliothikis")}
         </Button>
         <Button
           color={useColorModeValue(colors.primary, colors.lightBg)}
@@ -276,7 +277,7 @@ export default function LibraryPage() {
           }}
           justifyContent="center"
         >
-          {i18n.t("katalogosbibliothikis")}
+          {t("katalogosbibliothikis")}
         </Button>
       </Flex>
     </Flex>

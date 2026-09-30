@@ -39,9 +39,10 @@
 import { Accordion, Box, Text } from "@chakra-ui/react";
 import FAQCard from "../components/FAQCard";
 import { useFAQData } from "../hooks";
-import i18n from "../i18n";
+import { useTranslation } from "react-i18next";
 
 export default function FAQSettingsPage() {
+  const { t } = useTranslation();
   const questionsAndAnswers = useFAQData();
   return (
     <Box textAlign={"center"}>
@@ -54,10 +55,10 @@ export default function FAQSettingsPage() {
           paddingTop="10px"
           fontFamily="Syne"
         >
-          {i18n.t("faq_title")}
+          {t("faq_title")}
         </Text>
         <Text padding="15px" fontFamily="Syne">
-          {i18n.t("faq_subtitle")}
+          {t("faq_subtitle")}
         </Text>
       </Box>
       <Accordion allowToggle>

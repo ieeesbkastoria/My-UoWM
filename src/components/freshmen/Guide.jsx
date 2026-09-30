@@ -1,7 +1,7 @@
 import ReactMarkdown from "react-markdown";
 import { LeftArrowIcon } from "../../assets/icons";
 import { Flex, Divider, Heading, useColorModeValue } from "@chakra-ui/react";
-import i18n from "../../i18n";
+import { useTranslation } from "react-i18next";
 import { useScrollToTopOnLoad } from "../../hooks/useScrollToTopOnLoad";
 import { colors } from "../../theme/theme";
 
@@ -13,6 +13,7 @@ const markdownComponents = {
 };
 
 const Guide = ({ guideContent, onClick }) => {
+  const { t } = useTranslation();
   useScrollToTopOnLoad();
   return (
     <Flex direction="column" paddingX={4} align="center">
@@ -48,7 +49,7 @@ const Guide = ({ guideContent, onClick }) => {
           fontFamily="Syne"
           userSelect="none"
         >
-          {i18n.t("return_to_guides_list")}
+          {t("return_to_guides_list")}
         </Heading>
       </Flex>
       <Divider

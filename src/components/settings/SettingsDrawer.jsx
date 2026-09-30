@@ -23,7 +23,7 @@ import {
 } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import { CloseIcon } from "../../assets/icons";
-import i18n from "../../i18n";
+import { useTranslation } from "react-i18next";
 import LanguagePicker from "./LanguagePicker";
 import SettingsOption from "./SettingsOption";
 import ThemeToggle from "./ThemeToggle";
@@ -31,6 +31,7 @@ import { colors } from "../../theme/theme";
 import { resetConsent } from "../../analytics";
 
 export function SettingsDrawer({ isOpen, onClose }) {
+    const { t } = useTranslation();
     const handleShare = (e) => {
         const shareOpts = {
             title: "my-UWoM",
@@ -62,7 +63,7 @@ export function SettingsDrawer({ isOpen, onClose }) {
                     borderBottomWidth="1px"
                     fontFamily="Syne"
                 >
-                    {i18n.t("settings_title")}
+                    {t("settings_title")}
                 </DrawerHeader>
                 <DrawerBody
                     backgroundColor={useColorModeValue(colors.lightBg, "black")}
@@ -95,11 +96,11 @@ export function SettingsDrawer({ isOpen, onClose }) {
                             justifyContent={"space-between"}
                         >
                             <Link to={"/faq"}>
-                                <SettingsOption Icon={FaQuestionCircle} onClick={onClose} text={i18n.t("frequent_questions")} />
+                                <SettingsOption Icon={FaQuestionCircle} onClick={onClose} text={t("frequent_questions")} />
                             </Link>
 
                             <Link to={"/about"}>
-                                <SettingsOption Icon={FaInfoCircle} onClick={onClose} text={i18n.t("about_us")} />
+                                <SettingsOption Icon={FaInfoCircle} onClick={onClose} text={t("about_us")} />
                             </Link>
 
                             <a
@@ -107,30 +108,30 @@ export function SettingsDrawer({ isOpen, onClose }) {
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                <SettingsOption Icon={FaFileAlt} onClick={onClose} text={i18n.t("license")} />
+                                <SettingsOption Icon={FaFileAlt} onClick={onClose} text={t("license")} />
                             </a>
                             <a
-                                href={i18n.t("app_manual_link")}
+                                href={t("app_manual_link")}
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                <SettingsOption Icon={FaBook} onClick={onClose} text={i18n.t("app_manual")} />
+                                <SettingsOption Icon={FaBook} onClick={onClose} text={t("app_manual")} />
 
                             </a>
-                            {/* <SettingsOption Icon={FaShareAlt} onClick={handleShare} text={i18n.t("share_app")} /> */}
+                            {/* <SettingsOption Icon={FaShareAlt} onClick={handleShare} text={t("share_app")} /> */}
                             <a
                                 href="https://netsim.cs.uowm.gr/gitlab/ieee-lab/my.cs.uowm"
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                <SettingsOption Icon={FaGitlab} onClick={onClose} text={i18n.t("gitlab_contribute")} />
+                                <SettingsOption Icon={FaGitlab} onClick={onClose} text={t("gitlab_contribute")} />
                             </a>
                             <a
                                 href="https://forms.gle/FhbS51RGeBb1xzKi7"
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                <SettingsOption Icon={FaRegComment} onClick={onClose} text={i18n.t("form_feedback")} />
+                                <SettingsOption Icon={FaRegComment} onClick={onClose} text={t("form_feedback")} />
                             </a>
                             {/* Reload so an already loaded GA script is dropped and the banner asks again */}
                             <SettingsOption
@@ -140,7 +141,7 @@ export function SettingsDrawer({ isOpen, onClose }) {
                                     resetConsent();
                                     window.location.reload();
                                 }}
-                                text={i18n.t("consent_settings")}
+                                text={t("consent_settings")}
                             />
                         </Box>
                     </Box>
@@ -162,7 +163,7 @@ export function SettingsDrawer({ isOpen, onClose }) {
                             <CloseIcon />
                         </Box>}
                     >
-                        {i18n.t("close")}
+                        {t("close")}
                     </Button>
                 </DrawerFooter>
             </DrawerContent>

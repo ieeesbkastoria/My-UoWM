@@ -1,11 +1,12 @@
 import { Box, Flex, useColorModeValue } from "@chakra-ui/react";
 import ServicesCard from "../components/ServicesCard";
-import i18n from "../i18n";
+import { useTranslation } from "react-i18next";
 import React from 'react';
 import { colors } from "../theme/theme";
 
 
 function StudentCarePage() {
+  const { t } = useTranslation();
   const containerStyle = {
     display: 'flex',
     flexDirection: 'column',
@@ -45,7 +46,7 @@ function StudentCarePage() {
             w="100%"
             fontSize={{ base: "md", lg: "2xl" }}
           > 
-            {i18n.t("StudentCare")}
+            {t("StudentCare")}
           </Flex>
       </Box>
       <br></br>
@@ -53,47 +54,47 @@ function StudentCarePage() {
           <ServicesCard
                 srv={{
                 url: "https://myfeo.uowm.gr/en/archiki-english/", 
-                title: i18n.t("Myfeo"),
+                title: t("Myfeo"),
                 imgUrl: "UoWM.png",
                 }}
               />
               <ServicesCard
                 srv={{ 
                 url: "https://holistic.uowm.gr/",
-                title: i18n.t("OlistikhMerimna"), 
+                title: t("OlistikhMerimna"), 
                 imgUrl: "UoWM.png" }}
               />
               <ServicesCard
                 srv={{ 
                 url: "https://www.uowm.gr/dioikisi/dioikitikes-ypiresies/dieythynsi-akadimaikon-thematon-kai-foititikis-merimnas/tmima-foititikis-spoydastikis-merimnas/iatrofarmakeytiki-perithalpsi/",
-                title: i18n.t("MedicalCare"), 
+                title: t("MedicalCare"), 
                 imgUrl: "UoWM.png" }}
               />
               <ServicesCard
                 srv={{
                 url: "https://www.uowm.gr/dioikisi/dioikitikes-ypiresies/dieythynsi-akadimaikon-thematon-kai-foititikis-merimnas/tmima-foititikis-spoydastikis-merimnas/sitisi/", 
-                title: i18n.t("Sitish"), 
+                title: t("Sitish"), 
                 imgUrl:"UoWM.png",
                 }}
               />
               <ServicesCard
                 srv={{
                 url: "https://www.uowm.gr/dioikisi/dioikitikes-ypiresies/dieythynsi-akadimaikon-thematon-kai-foititikis-merimnas/tmima-foititikis-spoydastikis-merimnas/stegasi/", 
-                title: i18n.t("Stegash"), 
+                title: t("Stegash"), 
                 imgUrl: "UoWM.png",
                 }}
               />
               <ServicesCard
                 srv={{
                 url: "https://www.uowm.gr/dioikisi/dioikitikes-ypiresies/dieythynsi-akadimaikon-thematon-kai-foititikis-merimnas/tmima-foititikis-spoydastikis-merimnas/foititiko-stegastiko-epidoma/", 
-                title: i18n.t("FoithtikoEpidoma"), 
+                title: t("FoithtikoEpidoma"), 
                 imgUrl: "UoWM.png",
                 }}
               />
               <ServicesCard
                 srv={{
                 url: "https://www.uowm.gr/dioikisi/dioikitikes-ypiresies/dieythynsi-akadimaikon-thematon-kai-foititikis-merimnas/tmima-foititikis-spoydastikis-merimnas/eyropaiki-karta-asfalisis/", 
-                title: i18n.t("EuroCardAsfalish"), 
+                title: t("EuroCardAsfalish"), 
                 imgUrl: "UoWM.png",
                 }}
               />

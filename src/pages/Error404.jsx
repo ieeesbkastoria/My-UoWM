@@ -38,9 +38,10 @@
 
 import { Box, Button, Text, useColorModeValue } from "@chakra-ui/react";
 import { useNavigate } from "react-router-dom";
-import i18n from "../i18n";
+import { useTranslation } from "react-i18next";
 
 function Error404() {
+    const { t } = useTranslation();
     const navigate = useNavigate();
 
   return (
@@ -51,9 +52,9 @@ function Error404() {
       fontSize={{ sm: 11.95, md: 16, lg: 26, xl: 32 }}
     >
       <Text fontSize={{ sm: 26, md: 30, lg: 34, xl: 38 }}>
-        {i18n.t("error_404")}
+        {t("error_404")}
         <br />
-        {i18n.t("page_not_found")}
+        {t("page_not_found")}
         <br />
         <br />
         
@@ -65,7 +66,7 @@ function Error404() {
           _hover={{ color: "blue.500" }}
           onClick={() => navigate("/")}
         >
-          {i18n.t("go_to_homepage")}
+          {t("go_to_homepage")}
         </Button>
                 
       </Text>

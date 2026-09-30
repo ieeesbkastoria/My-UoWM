@@ -7,14 +7,13 @@ import {
 } from "@chakra-ui/react";
 import { TimeIcon } from "@chakra-ui/icons";
 import { useTranslation } from "react-i18next";
-import i18n from "../i18n";
 import { menu } from "../assets/data/restaurantMenu";
 import { dayKeys, greekDays, englishDays } from "../utils/days";
 import { getPreviousWeekKey } from "../utils/date";
 import { colors } from "../theme/theme";
 
 export default function RestaurantUniversity() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   React.useEffect(() => {
     window.scrollTo(0, 0);
   }, []);

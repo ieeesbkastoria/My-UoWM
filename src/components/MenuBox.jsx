@@ -49,10 +49,11 @@ import { useMemo } from "react";
 import { useNavigate } from "react-router-dom";
 import { DiagonalRightArrowIcon, RightArrowIcon } from "../assets/icons";
 import { useDepName, useDepartments } from "../hooks";
-import i18n from "../i18n";
+import { useTranslation } from "react-i18next";
 import { colors } from "../theme/theme";
 
 export default function MenuBox({ category }) {
+  const { t } = useTranslation();
   const { title, iconSVG, route, span, isExternal, requireSelection } =
       category;
   const { depName, depCode } = useDepName();
@@ -93,8 +94,8 @@ export default function MenuBox({ category }) {
       if (!toast.isActive(id)) {
         toast({
           id,
-          title: i18n.t("error_title"),
-          description: i18n.t("error_description"),
+          title: t("error_title"),
+          description: t("error_description"),
           status: "error",
           duration: 5000,
           isClosable: true,

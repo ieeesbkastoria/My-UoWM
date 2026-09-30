@@ -45,6 +45,7 @@ import { Categories } from "../assets/ConfigRoutes";
 import { LeftArrowIcon } from "../assets/icons";
 import HomeIcon from "../assets/icons/HomeIcon";
 import i18n from "../i18n";
+import { useTranslation } from "react-i18next";
 import { colors } from "../theme/theme";
 function RouteDictionary(route) {
   if (route === "/") return i18n.t("initial_page");
@@ -56,6 +57,7 @@ function RouteDictionary(route) {
 }
 
 export default function Header() {
+  const { t } = useTranslation();
   const navigate = useNavigate();
   const loc = useLocation();
   const [currentName, setCurrentName] = useState(RouteDictionary(loc.pathname));
@@ -97,7 +99,7 @@ export default function Header() {
               as="button"
               type="button"
               onClick={goToHomePage}
-              aria-label={i18n.t("go_to_homepage")}
+              aria-label={t("go_to_homepage")}
             >
               <Image src={myCS} alt="myCS" w={{ sm: "40px", xl: "60px" }} />
             </Box>
@@ -110,7 +112,7 @@ export default function Header() {
                   as="button"
                   type="button"
                   display="block"
-                  aria-label={i18n.t("go_to_homepage")}
+                  aria-label={t("go_to_homepage")}
                   cursor="pointer"
                   onClick={goToHomePage}
                   w={{ sm: "20px", lg: "20px", xl: "24px" }}
@@ -139,7 +141,7 @@ export default function Header() {
               <Box
                 as="button"
                 type="button"
-                aria-label={i18n.t("go_to_homepage")}
+                aria-label={t("go_to_homepage")}
                 cursor="pointer"
                 onClick={goToHomePage}
                 w={{ sm: "20px", lg: "20px", xl: "24px" }}
@@ -172,7 +174,7 @@ export default function Header() {
         <Box
           as="button"
           type="button"
-          aria-label={i18n.t("go_to_homepage")}
+          aria-label={t("go_to_homepage")}
           onClick={goToHomePage}
         >
           <HomeIcon />

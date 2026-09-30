@@ -37,10 +37,11 @@
 */
 import React from 'react';
 import { Flex, Box, useColorModeValue } from "@chakra-ui/react";
-import i18n from "../i18n";
+import { useTranslation } from "react-i18next";
 import { colors } from "../theme/theme";
 
 function MapPage() {
+  const { t } = useTranslation();
   const containerStyle = {
     display: 'flex',
     flexDirection: 'column',
@@ -81,7 +82,7 @@ function MapPage() {
             fontFamily="Syne"
             w="100%"
             fontSize={{ base: "md", lg: "2xl" }}
-          > {i18n.t("MapInfo")}
+          > {t("MapInfo")}
           </Flex>
         </Box>
       <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1xjlab_NeXx0zko8xr77Garj0bVh7p-A&ehbc=2E312F&noprof=1" 

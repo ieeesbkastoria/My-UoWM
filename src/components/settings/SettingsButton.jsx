@@ -43,8 +43,9 @@ import {
 } from "@chakra-ui/react";
 import { SettingsIcon } from "../../assets/icons";
 import { SettingsDrawer } from "./SettingsDrawer";
-import i18n from "../../i18n";
+import { useTranslation } from "react-i18next";
 export default function MenuButton() {
+  const { t } = useTranslation();
   const { isOpen, onOpen, onClose } = useDisclosure();
   // Close the drawer when the user presses the browser's back button
   useEffect(() => {
@@ -65,7 +66,7 @@ export default function MenuButton() {
         display="block"
         w={{ sm: "30px", lg: "40px" }}
         cursor="pointer"
-        aria-label={i18n.t("settings_title")}
+        aria-label={t("settings_title")}
         onClick={handleClick}
         fontFamily="Syne"
       >
