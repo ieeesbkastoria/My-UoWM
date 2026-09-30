@@ -3,7 +3,6 @@ import { useScrollToTopOnLoad } from './useScrollToTopOnLoad';
 import { useServices } from './useServices';
 import { useLocalStorage } from './useLocalStorage';
 import { useDepName } from './useDepName';
-import { useSecretary } from './useSecretary';
 import { useFAQData } from './useFAQData';
 import { useSocialMediaURLs } from './useSocialMediaURLs';
 import { useDepartments } from './useDepartments';
@@ -14,7 +13,6 @@ export {
     useServices,
     useLocalStorage,
     useDepName,
-    useSecretary,
     useFAQData,
     useSocialMediaURLs,
     useDepartments,
