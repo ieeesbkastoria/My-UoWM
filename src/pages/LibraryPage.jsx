@@ -120,7 +120,7 @@ export default function LibraryPage() {
               </Box>
               <Box mx="0.5rem">
                 {LIBRARY_OPENING_HOURS.on_weekend.start
-                  ? `${LIBRARY_OPENING_HOURS.on_on_weekend.start}-${LIBRARY_OPENING_HOURS.on_on_weekend.end}`
+                  ? `${LIBRARY_OPENING_HOURS.on_weekend.start}-${LIBRARY_OPENING_HOURS.on_weekend.end}`
                   : i18n.t("kleista")}
               </Box>
             </Flex>
