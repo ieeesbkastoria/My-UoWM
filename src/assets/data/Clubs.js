@@ -1,6 +1,6 @@
 import i18n from "../../i18n";
-import klsImg from "../images/KLS.png";
-import SPFImg from "../images/SPF.png";
+import klsImg from "../images/KLS.webp";
+import SPFImg from "../images/SPF.webp";
 import MusicImg from "../images/MusicTeam.png";
 export const ClubsData = [
     {

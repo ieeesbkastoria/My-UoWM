@@ -1,6 +1,6 @@
 import i18n from "../../i18n";
 import eudoxus from "../../assets/images/eudoxus.png";
-import matlab from "../../assets/images/matlab.png";
+import matlab from "../../assets/images/matlab.webp";
 
 export const servicesData = [
     {
