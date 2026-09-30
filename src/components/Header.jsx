@@ -93,18 +93,24 @@ export default function Header() {
             justifyContent="space-between"
             w={{ sm: "100%", lg: "fit-content" }}
           >
-            <Image
-              src={myCS}
+            <Box
+              as="button"
+              type="button"
               onClick={goToHomePage}
-              cursor="pointer"
-              w={{ sm: "40px", xl: "60px" }}
-            />
+              aria-label={i18n.t("go_to_homepage")}
+            >
+              <Image src={myCS} alt="myCS" w={{ sm: "40px", xl: "60px" }} />
+            </Box>
             <Box
               display={{ sm: "block", lg: "none" }}
               className={useColorModeValue("light-mode-svg", "dark-mode-svg")}
             >
               {loc.pathname !== "/" ? (
                 <Box
+                  as="button"
+                  type="button"
+                  display="block"
+                  aria-label={i18n.t("go_to_homepage")}
                   cursor="pointer"
                   onClick={goToHomePage}
                   w={{ sm: "20px", lg: "20px", xl: "24px" }}
@@ -131,6 +137,9 @@ export default function Header() {
             </Heading>
             {loc.pathname !== "/" ? (
               <Box
+                as="button"
+                type="button"
+                aria-label={i18n.t("go_to_homepage")}
                 cursor="pointer"
                 onClick={goToHomePage}
                 w={{ sm: "20px", lg: "20px", xl: "24px" }}
@@ -160,7 +169,12 @@ export default function Header() {
         position="fixed"
         bottom="0"
       >
-        <Box onClick={goToHomePage}>
+        <Box
+          as="button"
+          type="button"
+          aria-label={i18n.t("go_to_homepage")}
+          onClick={goToHomePage}
+        >
           <HomeIcon />
         </Box>
         <SettingsButton />
