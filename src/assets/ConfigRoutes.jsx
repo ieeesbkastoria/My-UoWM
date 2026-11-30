@@ -64,7 +64,7 @@ export const Categories = [
   {
     titleKey: "announcements",
     iconSVG: <DepAnnounceIcon />,
-    route: "https://cs.uowm.gr/category/announcements/",
+    route: "https://old.cs.uowm.gr/category/announcements/",
     span: 2,
     isExternal: true,
     position: 1,
@@ -74,7 +74,7 @@ export const Categories = [
   {
     titleKey: "course_schedule",
     iconSVG: <CalendarTimeIcon />,
-    route: "https://cs.uowm.gr/archiki-selida/orologio-programma-mathimaton",
+    route: "https://old.cs.uowm.gr/archiki-selida/orologio-programma-mathimaton",
     span: 1,
     isExternal: true,
     position: 2,
@@ -154,7 +154,7 @@ export const Categories = [
   {
     titleKey: "exams_schedule",
     iconSVG: <ExamsTestIcon />,
-    route: "https://cs.uowm.gr/archiki-selida/programma-spoudwn/programma-exetaseon/",
+    route: "https://old.cs.uowm.gr/archiki-selida/programma-spoudwn/programma-exetaseon/",
     isExternal: true,
     span: 1,
     position: 10,
@@ -184,7 +184,7 @@ export const Categories = [
   {
     titleKey: "academic_personnel",
     iconSVG: <PeopleIcon />,
-    route: "https://cs.uowm.gr/archiki-selida/prosopiko/",
+    route: "https://old.cs.uowm.gr/archiki-selida/prosopiko/",
     span: 1,
     isExternal: true,
     position: 13,

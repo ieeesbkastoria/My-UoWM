@@ -59,12 +59,12 @@ export const servicesData = [
             },
             {
                 titleKey: "Academic_Advisor",
-                url: "https://cs.uowm.gr/archiki-selida/akadimaikos-symvoylos/",
+                url: "https://old.cs.uowm.gr/archiki-selida/akadimaikos-symvoylos/",
                 imgUrl: "UoWM.png"
             },
             {
                 titleKey: "Complaints_Management",
-                url: "https://cs.uowm.gr/diadikasia-diacheirisis-paraponon/",
+                url: "https://old.cs.uowm.gr/diadikasia-diacheirisis-paraponon/",
                 imgUrl: "UoWM.png"
             },
         ],
