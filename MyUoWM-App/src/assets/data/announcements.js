@@ -43,7 +43,7 @@ import { DEPARTMENT_CODES } from "./DepNames";
 export const AnnouncementsData = [
   {
     code: DEPARTMENT_CODES.INFORMATICS,
-    link: "https://cs.uowm.gr/category/announcements/",
+    link: "https://old.cs.uowm.gr/category/announcements/",
 
   },
 ]

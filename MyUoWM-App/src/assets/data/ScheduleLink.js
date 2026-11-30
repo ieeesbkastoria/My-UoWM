@@ -44,7 +44,7 @@ export const schedulesData = new Map([
     DEPARTMENT_CODES.INFORMATICS,
     {
       semester:
-        "https://cs.uowm.gr/archiki-selida/orologio-programma-mathimaton",
+        "https://old.cs.uowm.gr/archiki-selida/orologio-programma-mathimaton",
     },
   ]
 ]);
